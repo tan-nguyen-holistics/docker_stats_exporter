@@ -1,7 +1,3 @@
-import './public_tenants.model.aml' {
-  public_tenants_1 as model__public_tenants_1
-}
-
 Model test_query_model {
   type: 'query'
   label: 'Test Query Model'
@@ -326,6 +322,6 @@ Model test_query_model {
   owner: 'admin@domain.com'
   query: @sql select * from {{ #public_tenants_1 }} where id > 100;;
   models: [
-    model__public_tenants_1
+    public_tenants_1
   ]
 }
