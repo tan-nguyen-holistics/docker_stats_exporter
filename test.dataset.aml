@@ -3,7 +3,8 @@ Dataset test {
   description: ''
   data_source_name: 'development_1'
   models: [
-    public_activities
+    public_activities,
+    public_users
   ]
   relationships: [
 
