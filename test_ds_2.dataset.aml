@@ -1,0 +1,12 @@
+Dataset test_ds_2 {
+  label: 'Test Ds 2'
+  description: ''
+  data_source_name: 'development_1'
+  models: [
+    public_activities,
+    test_query_model
+  ]
+  relationships: [
+  ]
+  owner: 'admin@domain.com'
+}

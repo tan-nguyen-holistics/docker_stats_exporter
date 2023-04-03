@@ -3,7 +3,7 @@ Model public_users {
   label: 'Users'
   description: ''
   data_source_name: 'development_1'
-  dimension id {
+  dimension id22 {
     label: 'Id'
     type: 'number'
     hidden: false
@@ -111,7 +111,7 @@ Model public_users {
     hidden: false
     definition: @sql {{ #SOURCE.tenant_id }};;
   }
-  dimension authentication_token {
+  dimension authentication_token2 {
     label: 'Authentication Token'
     type: 'text'
     hidden: false
