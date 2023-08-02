@@ -3,7 +3,7 @@ Model public_users {
   label: 'Users'
   description: ''
   data_source_name: 'development_1'
-  dimension id22 {
+  dimension id {
     label: 'Id'
     type: 'number'
     hidden: false
