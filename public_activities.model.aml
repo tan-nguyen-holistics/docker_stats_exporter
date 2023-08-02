@@ -20,7 +20,7 @@ Model public_activities {
     type: 'number'
     hidden: false
     definition: @sql {{ #SOURCE.trackable_id }};;
-  }
+  }fsdfsdfsd
   dimension trackable_type {
     label: 'Trackable Type'
     type: 'text'
