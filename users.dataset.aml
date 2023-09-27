@@ -1,0 +1,11 @@
+Dataset users {
+  label: 'Users'
+  description: ''
+  data_source_name: 'development_1'
+  models: [
+    public_users
+  ]
+  relationships: [
+  ]
+  owner: 'admin@domain.com'
+}

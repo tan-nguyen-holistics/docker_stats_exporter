@@ -1,0 +1,58 @@
+Dashboard tn_dashboard {
+  title: 'A new dashboard' 
+
+
+  block source_filter_1: FilterBlock {
+    type: 'field' // or 'field'
+    label: 'Sample text filter'
+    // use the below source for 'field' filter
+    source: FieldFilterSource {
+      dataset: test
+      field: ref('public_users', 'name')
+    }
+    default {
+      operator: 'is'
+      value: 'Admin'
+    }
+  }
+
+    block source_filter_2: FilterBlock {
+    type: 'field' // or 'field'
+    label: 'Sample text filter'
+    // use the below source for 'field' filter
+    source: FieldFilterSource {
+      dataset: test
+      field: ref('public_users', 'tenant_id')
+    }
+  }
+
+
+
+  block bar_chart: VizBlock {
+    label: 'A bar chart'
+    viz: BarChart {
+      dataset: test
+      x_axis: ref('public_users', 'tenant_id')
+      y_axis {
+        series {
+          field {
+            ref: ref('public_users', 'id')
+            aggregation: 'count'
+          }
+        }
+      }
+    }
+  }
+
+  interactions: [
+    FilterInteraction  {
+      from: 'source_filter_1'
+      to: [
+        'bar_chart'
+      ]
+    }
+  ]
+  // view  {
+  //   def: 
+  // }
+}

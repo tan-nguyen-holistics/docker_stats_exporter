@@ -3,7 +3,7 @@ Model public_users {
   label: 'Users'
   description: ''
   data_source_name: 'development_1'
-  dimension id22 {
+  dimension id {
     label: 'Id'
     type: 'number'
     hidden: false
@@ -21,7 +21,7 @@ Model public_users {
     hidden: false
     definition: @sql {{ #SOURCE.name }};;
   }
-  dimension email {
+  dimension email3232 {
     label: 'Email'
     type: 'text'
     hidden: false
@@ -188,6 +188,17 @@ Model public_users {
     type: 'truefalse'
     hidden: false
     definition: @sql {{ #SOURCE.dev_mode_enabled }};;
+  }
+  measure aql {
+    label: 'AQL field'
+    type: 'number'
+    definition: @aql count(public_users.id);;
+  }
+
+  param test_param {
+    label: 'test param'
+    type: 'text'
+    allowed_values: ['alo', 'hi']
   }
 
   owner: 'admin@domain.com'

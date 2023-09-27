@@ -7,7 +7,6 @@ Dataset test {
     public_users
   ]
   relationships: [
-
   ]
   owner: 'admin@domain.com'
 }
