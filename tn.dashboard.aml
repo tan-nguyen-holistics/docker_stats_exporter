@@ -1,5 +1,5 @@
 Dashboard tn_dashboard {
-  title: 'A new dashboard' 
+  title: 'A new dashboard'
 
 
   block source_filter_1: FilterBlock {
@@ -16,7 +16,7 @@ Dashboard tn_dashboard {
     }
   }
 
-    block source_filter_2: FilterBlock {
+  block source_filter_2: FilterBlock {
     type: 'field' // or 'field'
     label: 'Sample text filter'
     // use the below source for 'field' filter
@@ -25,8 +25,6 @@ Dashboard tn_dashboard {
       field: ref('public_users', 'tenant_id')
     }
   }
-
-
 
   block bar_chart: VizBlock {
     label: 'A bar chart'
@@ -45,14 +43,19 @@ Dashboard tn_dashboard {
   }
 
   interactions: [
-    FilterInteraction  {
+    FilterInteraction {
       from: 'source_filter_1'
-      to: [
-        'bar_chart'
-      ]
+      to: 'bar_chart'
+      field: ref('public_users', 'name')
     }
   ]
-  // view  {
-  //   def: 
-  // }
+  view: CanvasLayout {
+    label: 'View 1'
+    block bar_chart {
+      position: pos(10, 80, 600, 400)
+    }
+    block source_filter_2 {
+      position: pos(620, 0, 540, 70)
+    }
+  }
 }
