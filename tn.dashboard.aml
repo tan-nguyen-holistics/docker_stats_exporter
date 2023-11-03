@@ -1,18 +1,15 @@
 Dashboard tn_dashboard {
   title: 'A new dashboard'
-
-
   block source_filter_1: FilterBlock {
-    type: 'field' // or 'field'
-    label: 'Sample text filter'
-    // use the below source for 'field' filter
+    label: 'Uhuhu filter'
+    type: 'field'
     source: FieldFilterSource {
       dataset: test
       field: ref('public_users', 'name')
     }
     default {
       operator: 'is'
-      value: 'Admin'
+      value: []
     }
   }
 
@@ -25,23 +22,52 @@ Dashboard tn_dashboard {
       field: ref('public_users', 'tenant_id')
     }
   }
-
   block bar_chart: VizBlock {
     label: 'A bar chart'
     viz: BarChart {
       dataset: test
-      x_axis: ref('public_users', 'tenant_id')
+      x_axis: VizFieldFull {
+        ref: ref('public_users', 'tenant_id')
+        format {
+          type: 'number'
+          pattern: 'inherited'
+        }
+      }
+      legend: VizFieldFull {
+        ref: ref('public_users', 'role')
+        format {
+          type: 'text'
+        }
+      }
       y_axis {
         series {
           field {
             ref: ref('public_users', 'id')
-            aggregation: 'count'
+            aggregation: 'count distinct'
+            format {
+              type: 'number'
+              pattern: 'inherited'
+            }
+          }
+          settings {
+            color: 'auto'
+            point admin {
+              color: 'auto'
+            }
+            point analyst {
+              color: 'auto'
+            }
+            point public {
+              color: 'auto'
+            }
+            point user {
+              color: 'auto'
+            }
           }
         }
       }
     }
   }
-
   interactions: [
     FilterInteraction {
       from: 'source_filter_1'
@@ -51,8 +77,9 @@ Dashboard tn_dashboard {
   ]
   view: CanvasLayout {
     label: 'View 1'
+    height: 550
     block bar_chart {
-      position: pos(10, 80, 600, 400)
+      position: pos(10, 80, 910, 450)
     }
     block source_filter_2 {
       position: pos(620, 0, 540, 70)
