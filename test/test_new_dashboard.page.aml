@@ -45,6 +45,30 @@ Choose from three editing modes: **Visual Editor** for beginner-friendly customi
       value: 'default'
     }
   }
+  block v1: VizBlock {
+    label: 'saved exploration'
+    viz: DataTable {
+      dataset: test_ds_2
+      fields: [
+        VizFieldFull {
+          ref: ref('public_activities', 'trackable_type')
+          format {
+            type: 'text'
+          }
+        },
+        VizFieldFull {
+          ref: ref('public_activities', 'id1')
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+      }
+    }
+  }
 
   view: CanvasLayout {
     label: 'View 1'
