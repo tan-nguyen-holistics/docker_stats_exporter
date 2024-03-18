@@ -318,6 +318,14 @@ Model test_query_model {
     hidden: false
     definition: @sql {{ #SOURCE.duplicated }};;
   }
+    measure new_measure {
+    label: 'New measure'
+    description: ''
+    type: 'truefalse'
+    hidden: false
+    aggregation_type: 'count'
+    definition: @sql {{ #SOURCE.duplicated };;
+  }
 
   owner: 'admin@domain.com'
   query: @sql select * from {{ #public_tenants_1 }} where id > 100;;
