@@ -69,6 +69,23 @@ Choose from three editing modes: **Visual Editor** for beginner-friendly customi
       }
     }
   }
+  block v2: VizBlock {
+    label: 'test_11'
+    viz: DataTable {
+      dataset: test
+      fields: [
+        VizFieldFull {
+          ref: ref('public_activities', 'recipient_type')
+          format {
+            type: 'text'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+      }
+    }
+  }
   view: CanvasLayout {
     label: 'View 1'
     height: 800
