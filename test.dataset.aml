@@ -5,6 +5,8 @@ Dataset test {
   models: [
     public_activities,
     public_users
+    ,
+    alo
   ]
   relationships: [
   ]
