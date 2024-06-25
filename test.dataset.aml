@@ -9,6 +9,7 @@ Dataset test {
     alo
   ]
   relationships: [
+    relationship(public_activities.owner_id > public_users.id, true)
   ]
   owner: 'admin@domain.com'
 }

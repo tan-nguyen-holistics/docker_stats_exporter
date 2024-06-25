@@ -9,5 +9,41 @@ Dataset test_ds_24 {
   relationships: [
   ]
   owner: 'admin@domain.com'
+  metric count_id {
+    label: "Count id"
+    type: "number"
+    definition: @aql count(public_activities.id);;
+  }
+  metric another {
+    label: "Untitled metric"
+    type: "text"
+    definition: @aql public_activities.trackable_name;;
+  }
+  metric metric_3 {
+    label: "Untitled metric 3"
+    type: "text"
+    definition: @aql public_activities.trackable_name 12121;;
+  }
+  metric ahihi {
+    label: "ahihi"
+    type: "number"
+    definition: @aql count(public_activities.impersonator_id);;
+  }
+  metric edit_custom_metric {
+    label: "edit custom metric"
+    type: "number"
+    definition: @aql count(public_activities.trackable_type);;
+  }
+  dimension aql_dim {
+    label: "Alo nghe hong"
+    type: "text"
+    definition: @aql public_activities.trackable_type;;
+    model: public_activities
+  }
+  dimension custom_dim {
+    label: "Untitled dimension"
+    type: "datetime"
+    definition: @aql public_activities.created_at;;
+    model: public_activities
+  }
 }
-// error hihi
