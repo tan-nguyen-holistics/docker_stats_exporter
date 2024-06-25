@@ -5,7 +5,7 @@ Dashboard tn_dashboard {
     type: 'field'
     source: FieldFilterSource {
       dataset: test
-      field: ref('public_users', 'name')
+      field: ref('e_users', 'name')
     }
     default {
       operator: 'is'
@@ -19,7 +19,7 @@ Dashboard tn_dashboard {
     // use the below source for 'field' filter
     source: FieldFilterSource {
       dataset: test
-      field: ref('public_users', 'tenant_id')
+      field: ref('e_users', 'tenant_id')
     }
   }
   view: CanvasLayout {
