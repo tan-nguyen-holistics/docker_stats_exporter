@@ -1,9 +1,8 @@
 Dashboard test_new_dashboard {
   title: 'Test New Dashboard'
   description: ''''''
-
   block text_block: TextBlock {
-    content: @md   #  Welcome to Canvas Dashboard 🚀
+    content: @md   #  chim cook ne🚀
 
 <div class="flex space-x-6">
   <div class="flex-1">
@@ -45,30 +44,6 @@ Choose from three editing modes: **Visual Editor** for beginner-friendly customi
       value: 'default'
     }
   }
-  // block v1: VizBlock {
-  //   label: 'saved exploration'
-  //   viz: DataTable {
-  //     dataset: test_ds_2
-  //     fields: [
-  //       VizFieldFull {
-  //         ref: ref('public_activities', 'trackable_type')
-  //         format {
-  //           type: 'text'
-  //         }
-  //       },
-  //       VizFieldFull {
-  //         ref: ref('public_activities', 'id1')
-  //         format {
-  //           type: 'number'
-  //           pattern: 'inherited'
-  //         }
-  //       }
-  //     ]
-  //     settings {
-  //       show_row_number: true
-  //     }
-  //   }
-  // }
   block v2: VizBlock {
     label: 'test_11'
     viz: DataTable {
@@ -79,25 +54,59 @@ Choose from three editing modes: **Visual Editor** for beginner-friendly customi
           format {
             type: 'text'
           }
+        },
+        VizFieldFull {
+          ref: ref('public_activities', 'updated_at')
+          format {
+            type: 'datetime'
+          }
         }
       ]
       settings {
         show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
+  block v3: VizBlock {
+    label: 'test_ds_2_nha'
+    viz: DataTable {
+      dataset: test_ds_24
+      fields: [
+        VizFieldFull {
+          ref: 'edit_custom_metric'
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
       }
     }
   }
   view: CanvasLayout {
     label: 'View 1'
-    height: 800
+    height: 1020
     block text_block {
-      position: pos(40, 30, 1120, 420)
+      position: pos(50, 0, 1120, 420)
     }
     block filter_block {
-      position: pos(40, 460, 400, 80)
+      position: pos(70, 500, 400, 80)
     }
     block v2 {
-      position: pos(520, 510, 400, 300)
+      position: pos(380, 480, 400, 300)
+    }
+    block v3 {
+      position: pos(100, 590, 400, 300)
     }
   }
-
 }
