@@ -96,10 +96,10 @@ Dashboard test_new_dashboard {
       position: pos(40, 140, 400, 300)
     }
     block v3 {
-      position: pos(490, 20, 400, 300)
+      position: pos(560, 40, 400, 300)
     }
     block v4 {
-      position: pos(230, 480, 400, 300)
+      position: pos(480, 490, 400, 300)
     }
   }
 }
