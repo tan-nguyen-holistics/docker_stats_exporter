@@ -64,10 +64,10 @@ Choose from three editing modes: **Visual Editor** for beginner-friendly customi
       ]
       settings {
         show_row_number: true
-        aggregate_awareness {
-          enabled: true
-          debug_comments: true
-        }
+        // aggregate_awareness {
+        //   enabled: true
+        //   debug_comments: true
+        // }
       }
     }
   }
@@ -86,10 +86,10 @@ Choose from three editing modes: **Visual Editor** for beginner-friendly customi
       ]
       settings {
         show_row_number: true
-        aggregate_awareness {
-          enabled: true
-          debug_comments: true
-        }
+        // aggregate_awareness {
+        //   enabled: true
+        //   debug_comments: true
+        // }
       }
     }
   }
