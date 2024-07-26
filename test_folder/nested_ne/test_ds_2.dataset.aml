@@ -34,6 +34,13 @@ Dataset test_ds_24 {
     type: "number"
     definition: @aql count(public_activities.trackable_type);;
   }
+  metric abc_metric {
+    label: "test"
+    type: "text"
+    hidden: false
+    description: ""
+    definition: @aql public_activities.trackable_name;;
+  }
   dimension aql_dim {
     label: "Alo nghe hong"
     type: "text"
