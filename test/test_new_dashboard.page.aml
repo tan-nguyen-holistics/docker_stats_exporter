@@ -87,15 +87,17 @@ Dashboard test_new_dashboard {
     }
   }
   block v5: VizBlock {
-    label: ' 2341'
-    description: 'add new block ne'
+    label: ' checking nha 12121'
+    description: @md checking nha 1212121
+;;
     viz: DataTable {
       dataset: test_ds_24
       fields: [
         VizFieldFull {
-          ref: 'metric_3'
+          ref: 'count_id'
           format {
-            type: 'text'
+            type: 'number'
+            pattern: 'inherited'
           }
         }
       ]
@@ -118,13 +120,13 @@ Dashboard test_new_dashboard {
       position: pos(60, 190, 400, 300)
     }
     block v3 {
-      position: pos(650, 170, 400, 300)
+      position: pos(580, 20, 400, 300)
     }
     block v4 {
       position: pos(110, 560, 400, 300)
     }
     block v5 {
-      position: pos(740, 460, 400, 300)
+      position: pos(660, 590, 400, 300)
     }
   }
 }
