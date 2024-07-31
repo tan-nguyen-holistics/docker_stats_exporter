@@ -86,6 +86,28 @@ Dashboard test_new_dashboard {
       }
     }
   }
+  block v5: VizBlock {
+    label: ' 2341'
+    description: 'add new block ne'
+    viz: DataTable {
+      dataset: test_ds_24
+      fields: [
+        VizFieldFull {
+          ref: 'metric_3'
+          format {
+            type: 'text'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
   view: CanvasLayout {
     label: 'View 1'
     height: 1020
@@ -96,13 +118,16 @@ Dashboard test_new_dashboard {
       position: pos(60, 190, 400, 300)
     }
     block v3 {
-      position: pos(740, 270, 400, 300)
+      position: pos(650, 170, 400, 300)
     }
     block v4 {
-      position: pos(160, 570, 400, 300)
+      position: pos(110, 560, 400, 300)
+    }
+    block t1 {
+      position: pos(910, 510, 127, 40)
     }
     block v5 {
-      position: pos(650, 570, 400, 300)
+      position: pos(660, 640, 400, 300)
     }
   }
 }
