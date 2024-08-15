@@ -32,4 +32,5 @@ Dashboard tn_dashboard {
       position: pos(620, 0, 540, 70)
     }
   }
+  theme: H.themes.midnight
 }

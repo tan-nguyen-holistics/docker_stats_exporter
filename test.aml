@@ -1,0 +1,13 @@
+// Th hihi {
+//   bg_color: 'red'
+// }
+
+
+PageTheme ahihi {
+    background {
+      bg_color: "#FFFFFF"
+      bg_repeat: false
+      bg_size: "cover"
+      // bg_image:
+    }
+}
