@@ -112,13 +112,13 @@ Dashboard test_new_dashboard {
       position: pos(20, 10, 400, 300)
     }
     block v3 {
-      position: pos(570, 270, 400, 300)
+      position: pos(710, 270, 400, 300)
     }
     block v4 {
-      position: pos(90, 560, 400, 300)
+      position: pos(70, 460, 400, 300)
     }
     block v5 {
-      position: pos(750, 620, 400, 300)
+      position: pos(600, 720, 400, 300)
     }
     block filter_block {
       position: pos(710, 80, 400, 80)
