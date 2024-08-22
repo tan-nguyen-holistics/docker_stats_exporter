@@ -1,4 +1,4 @@
-Dashboard test_new_dashboard {
+Dashboard __test_new_dashboard {
   title: 'test thu lai cai nua ne'
   description: ''''''
 
