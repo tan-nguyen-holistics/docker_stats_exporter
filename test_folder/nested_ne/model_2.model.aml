@@ -6,8 +6,10 @@ Model public_activities_3 {
   dimension id1 {
     label: 'Id'
     type: 'number'
+    description: ""
     hidden: false
     definition: @sql {{ #SOURCE.id }};;
+    format: "#,###0.00,,\"M\" [\$\$]"
   }
   dimension trackable_id {
     label: 'Trackable Id'
