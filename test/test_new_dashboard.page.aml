@@ -1,5 +1,5 @@
 Dashboard test_new_dashboard {
-  title: 'test thu lai cai nua ne'
+  title: 'chet chi roi em oi aaaaaaaaaaaaaaaaaa'
   description: ''''''
 
   block filter_block: FilterBlock {
