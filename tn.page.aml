@@ -1,4 +1,4 @@
-Dashboard tn_dashboard {
+Dashboard tn_dashboard_11 {
   title: 'test cai nha ban oi'
   block source_filter_1: FilterBlock {
     label: 'Uhuhu filter'
