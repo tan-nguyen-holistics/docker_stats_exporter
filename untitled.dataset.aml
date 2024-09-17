@@ -1,5 +1,0 @@
-Dataset to_be_remove {
-  data_source_name: 'development_1'
-  models: []
-  relationships: []
-}
