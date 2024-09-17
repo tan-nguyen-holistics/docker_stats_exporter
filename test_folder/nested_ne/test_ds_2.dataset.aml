@@ -54,4 +54,10 @@ Dataset test_ds_24 {
     definition: @aql public_activities.created_at;;
     model: public_activities
   }
+
+  view {
+    model test_query_model {
+      field abc
+    }
+  }
 }
