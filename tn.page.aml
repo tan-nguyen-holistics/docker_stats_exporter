@@ -1,87 +1,87 @@
-Dashboard tn_dashboard {
-  title: 'test cai nha ban oi'
-  block source_filter_1: FilterBlock {
-    label: 'Uhuhu filter'
-    type: 'field'
-    source: FieldFilterSource {
-      dataset: test
-      field: ref('e_users', 'name')
-    }
-    default {
-      operator: 'is'
-      value: []
-    }
-  }
+// Dashboard tn_dashboard {
+//   title: 'test cai nha ban oi'
+//   block source_filter_1: FilterBlock {
+//     label: 'Uhuhu filter'
+//     type: 'field'
+//     source: FieldFilterSource {
+//       dataset: test
+//       field: ref('e_users', 'name')
+//     }
+//     default {
+//       operator: 'is'
+//       value: []
+//     }
+//   }
 
-  block source_filter_2: FilterBlock {
-    type: 'field' // or 'field'
-    label: 'Sample text filter'
-    // use the below source for 'field' filter
-    source: FieldFilterSource {
-      dataset: test
-      field: ref('e_users', 'tenant_id')
-    }
-  }
-  block t1: TextBlock {
-    content: @md asasa;;
-  }
-  block v1: VizBlock {
-    label: 'abc'
-    viz: DataTable {
-      dataset: test_ds_24
-      fields: [
-        VizFieldFull {
-          ref: 'ahihi'
-          format {
-            type: 'number'
-            pattern: 'inherited'
-          }
-        }
-      ]
-      settings {
-        show_row_number: true
-        aggregate_awareness {
-          enabled: true
-          debug_comments: true
-        }
-      }
-    }
-  }
-  view: CanvasLayout {
-    label: 'View 1'
-    height: 550
-    block source_filter_1 {
-      position: pos(600, 190, 300, 80)
-    }
-    block source_filter_2 {
-      position: pos(120, 380, 540, 70)
-    }
-    block t1 {
-      position: pos(70, 40, 75, 40)
-    }
-    block v1 {
-      position: pos(750, 320, 400, 300)
-    }
-  }
-  theme: H.themes.oasis
-  interactions: [
-    FilterInteraction {
-      from: 'source_filter_1'
-      to: [
-        CustomMapping {
-          block: 'source_filter_2'
-          field: ref('e_users', 'name')
-        }
-      ]
-    },
-    FilterInteraction {
-      from: 'source_filter_2'
-      to: [
-        CustomMapping {
-          block: 'source_filter_1'
-          field: ref('e_users', 'tenant_id')
-        }
-      ]
-    }
-  ]
-}
+//   block source_filter_2: FilterBlock {
+//     type: 'field' // or 'field'
+//     label: 'Sample text filter'
+//     // use the below source for 'field' filter
+//     source: FieldFilterSource {
+//       dataset: test
+//       field: ref('e_users', 'tenant_id')
+//     }
+//   }
+//   block t1: TextBlock {
+//     content: @md asasa;;
+//   }
+//   block v1: VizBlock {
+//     label: 'abc'
+//     viz: DataTable {
+//       dataset: test_ds_24
+//       fields: [
+//         VizFieldFull {
+//           ref: 'ahihi'
+//           format {
+//             type: 'number'
+//             pattern: 'inherited'
+//           }
+//         }
+//       ]
+//       settings {
+//         show_row_number: true
+//         aggregate_awareness {
+//           enabled: true
+//           debug_comments: true
+//         }
+//       }
+//     }
+//   }
+//   view: CanvasLayout {
+//     label: 'View 1'
+//     height: 550
+//     block source_filter_1 {
+//       position: pos(600, 190, 300, 80)
+//     }
+//     block source_filter_2 {
+//       position: pos(120, 380, 540, 70)
+//     }
+//     block t1 {
+//       position: pos(70, 40, 75, 40)
+//     }
+//     block v1 {
+//       position: pos(750, 320, 400, 300)
+//     }
+//   }
+//   theme: H.themes.oasis
+//   interactions: [
+//     FilterInteraction {
+//       from: 'source_filter_1'
+//       to: [
+//         CustomMapping {
+//           block: 'source_filter_2'
+//           field: ref('e_users', 'name')
+//         }
+//       ]
+//     },
+//     FilterInteraction {
+//       from: 'source_filter_2'
+//       to: [
+//         CustomMapping {
+//           block: 'source_filter_1'
+//           field: ref('e_users', 'tenant_id')
+//         }
+//       ]
+//     }
+//   ]
+// }
