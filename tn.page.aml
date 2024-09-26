@@ -47,41 +47,52 @@ Dashboard tn_dashboard {
       }
     }
   }
+  block v2: VizBlock {
+    label: 'create by explorer'
+    viz: DataTable {
+      dataset: users
+      fields: [
+        VizFieldFull {
+          ref: ref('public_users', 'current_sign_in_ip')
+          format {
+            type: 'text'
+          }
+        },
+        VizFieldFull {
+          ref: ref('public_users', 'name')
+          format {
+            type: 'text'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
   view: CanvasLayout {
     label: 'View 1'
-    height: 550
-    block source_filter_1 {
-      position: pos(600, 190, 300, 80)
-    }
-    block source_filter_2 {
-      position: pos(120, 380, 540, 70)
-    }
+    width: 1220
+    height: 800
     block t1 {
       position: pos(70, 40, 75, 40)
     }
     block v1 {
       position: pos(750, 320, 400, 300)
     }
+    block v2 {
+      position: pos(90, 400, 400, 300)
+    }
+    block source_filter_1 {
+      position: pos(600, 190, 300, 80)
+    }
+    block source_filter_2 {
+      position: pos(20, 190, 540, 70)
+    }
   }
   theme: H.themes.oasis
-  interactions: [
-    FilterInteraction {
-      from: 'source_filter_1'
-      to: [
-        CustomMapping {
-          block: 'source_filter_2'
-          field: ref('e_users', 'name')
-        }
-      ]
-    },
-    FilterInteraction {
-      from: 'source_filter_2'
-      to: [
-        CustomMapping {
-          block: 'source_filter_1'
-          field: ref('e_users', 'tenant_id')
-        }
-      ]
-    }
-  ]
 }
