@@ -11,7 +11,7 @@ Dashboard test_new_dashboard {
     }
   }
   block v2: VizBlock {
-    label: 'test_11'
+    label: 'test_11_ ahihi'
     viz: DataTable {
       dataset: test
       fields: [
@@ -30,10 +30,10 @@ Dashboard test_new_dashboard {
       ]
       settings {
         show_row_number: true
-  // aggregate_awareness {
-  //   enabled: true
-  //   debug_comments: true
-  // }
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
       }
     }
   }
@@ -112,16 +112,16 @@ Dashboard test_new_dashboard {
     width: 1240
     height: 1330
     block t1 {
-      position: pos(80, 40, 283, 40)
+      position: pos(120, 60, 283, 40)
     }
     block v2 {
-      position: pos(190, 180, 400, 300)
+      position: pos(230, 220, 400, 300)
     }
     block v3 {
       position: pos(780, 310, 400, 300)
     }
     block v4 {
-      position: pos(50, 570, 400, 300)
+      position: pos(100, 620, 400, 300)
     }
     block v5 {
       position: pos(650, 820, 400, 300)
