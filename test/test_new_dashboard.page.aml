@@ -82,8 +82,7 @@ Dashboard test_new_dashboard {
   }
   block v5: VizBlock {
     label: ' checking nha 12121'
-    description: @md checking nha 1212121
-;;
+    description: 'checking nha 1212121'
     viz: DataTable {
       dataset: test_ds_24
       fields: [
@@ -92,6 +91,12 @@ Dashboard test_new_dashboard {
           format {
             type: 'number'
             pattern: 'inherited'
+          }
+        },
+        VizFieldFull {
+          ref: 'abc_metric'
+          format {
+            type: 'date'
           }
         }
       ]
@@ -118,13 +123,13 @@ Dashboard test_new_dashboard {
       position: pos(120, 210, 400, 300)
     }
     block v3 {
-      position: pos(780, 310, 400, 300)
+      position: pos(670, 210, 400, 300)
     }
     block v4 {
-      position: pos(110, 580, 400, 300)
+      position: pos(130, 590, 400, 300)
     }
     block v5 {
-      position: pos(650, 820, 400, 300)
+      position: pos(670, 780, 400, 300)
     }
     block filter_block {
       position: pos(530, 50, 400, 80)
