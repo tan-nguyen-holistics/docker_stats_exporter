@@ -1,14 +1,6 @@
 Dashboard test_new_dashboard {
   title: 'edit truc tiep dashboard title nha 12121'
   description: ''''''
-  block filter_block: FilterBlock {
-    label: 'This is a Filter Block 121'
-    type: 'text'
-    default {
-      operator: 'is'
-      value: 'default'
-    }
-  }
   block v2: VizBlock {
     label: 'test_11_ ahihi_xyz 1111'
     viz: DataTable {
@@ -130,19 +122,5 @@ Dashboard test_new_dashboard {
     block v5 {
       position: pos(530, 720, 400, 300)
     }
-    block filter_block {
-      position: pos(600, 50, 400, 80)
-    }
   }
-  interactions: [
-    FilterInteraction {
-      from: 'filter_block'
-      to: [
-        CustomMapping {
-          block: 'v3'
-          field: ref('test_query_model', 'trackable_type')
-        }
-      ]
-    }
-  ]
 }
