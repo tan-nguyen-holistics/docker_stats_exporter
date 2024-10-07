@@ -1,7 +1,6 @@
 Dashboard test_new_dashboard {
   title: 'edit truc tiep dashboard title nha 12121'
   description: ''''''
-
   block filter_block: FilterBlock {
     label: 'This is a Filter Block'
     type: 'text'
@@ -126,13 +125,24 @@ Dashboard test_new_dashboard {
       position: pos(550, 180, 400, 300)
     }
     block v4 {
-      position: pos(250, 380, 400, 300)
+      position: pos(70, 520, 400, 300)
     }
     block v5 {
       position: pos(530, 720, 400, 300)
     }
     block filter_block {
-      position: pos(590, -40, 400, 80)
+      position: pos(600, 50, 400, 80)
     }
   }
+  interactions: [
+    FilterInteraction {
+      from: 'filter_block'
+      to: [
+        CustomMapping {
+          block: 'v2'
+          field: ref('public_activities', 'trackable_type')
+        }
+      ]
+    }
+  ]
 }
