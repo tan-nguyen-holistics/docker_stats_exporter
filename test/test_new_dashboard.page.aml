@@ -142,10 +142,6 @@ Dashboard test_new_dashboard {
         CustomMapping {
           block: 'v2'
           field: ref('public_activities', 'owner_type')
-        },
-        CustomMapping {
-          block: 'v4'
-          field: ref('test_query_model', 'owner_type')
         }
       ]
     }
