@@ -105,11 +105,7 @@ Dashboard test_new_dashboard {
   }
   block f1: FilterBlock {
     label: 'abc'
-    type: 'field'
-    source: FieldFilterSource {
-      dataset: test
-      field: ref('e_users', 'allow_authentication_token')
-    }
+    type: 'text'
     default {
       operator: 'is'
       value: []
@@ -139,4 +135,19 @@ Dashboard test_new_dashboard {
       position: pos(580, 650, 400, 300)
     }
   }
+  interactions: [
+    FilterInteraction {
+      from: 'f1'
+      to: [
+        CustomMapping {
+          block: 'v2'
+          field: ref('public_activities', 'owner_type')
+        },
+        CustomMapping {
+          block: 'v4'
+          field: ref('test_query_model', 'owner_type')
+        }
+      ]
+    }
+  ]
 }
