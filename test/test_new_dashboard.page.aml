@@ -2,7 +2,7 @@ Dashboard test_new_dashboard {
   title: 'edit truc tiep dashboard title nha 12121'
   description: ''''''
   block filter_block: FilterBlock {
-    label: 'This is a Filter Block'
+    label: 'This is a Filter Block 121'
     type: 'text'
     default {
       operator: 'is'
