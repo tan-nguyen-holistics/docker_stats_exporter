@@ -139,8 +139,8 @@ Dashboard test_new_dashboard {
       from: 'filter_block'
       to: [
         CustomMapping {
-          block: 'v2'
-          field: ref('public_activities', 'trackable_type')
+          block: 'v3'
+          field: ref('test_query_model', 'trackable_type')
         }
       ]
     }
