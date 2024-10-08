@@ -105,7 +105,11 @@ Dashboard test_new_dashboard {
   }
   block f1: FilterBlock {
     label: 'abc'
-    type: 'text'
+    type: 'field'
+    source: FieldFilterSource {
+      dataset: test
+      field: ref('public_activities', 'trackable_type')
+    }
     default {
       operator: 'is'
       value: []
@@ -116,7 +120,7 @@ Dashboard test_new_dashboard {
     width: 1240
     height: 1330
     block f1 {
-      position: pos(413, 10, 300, 100)
+      position: pos(420, 10, 300, 100)
       layer: 1
     }
     block t1 {
@@ -135,15 +139,4 @@ Dashboard test_new_dashboard {
       position: pos(580, 650, 400, 300)
     }
   }
-  interactions: [
-    FilterInteraction {
-      from: 'f1'
-      to: [
-        CustomMapping {
-          block: 'v2'
-          field: ref('public_activities', 'owner_type')
-        }
-      ]
-    }
-  ]
 }
