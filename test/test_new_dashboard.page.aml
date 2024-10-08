@@ -151,4 +151,19 @@ Dashboard test_new_dashboard {
       position: pos(580, 650, 400, 300)
     }
   }
+  interactions: [
+    FilterInteraction {
+      from: 'f2'
+      to: [
+        CustomMapping {
+          block: 'v2'
+          field: ref('e_users', 'name')
+        },
+        CustomMapping {
+          block: 'v3'
+          field: ref('test_query_model', 'key')
+        }
+      ]
+    }
+  ]
 }
