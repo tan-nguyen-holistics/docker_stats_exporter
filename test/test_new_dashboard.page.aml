@@ -1,133 +1,141 @@
 Dashboard test_new_dashboard {
-  title: 'chet chi roi em oi aaaaaaaaaaaaaaaaaa'
-  description: ''''''
-
-  block filter_block: FilterBlock {
-    label: 'This is a Filter Block'
-    type: 'text'
+  title: 'Dashboard for Public Activities'
+  description: 'This dashboard provides insights into public activities over time, including different metrics associated with these activities.'
+  block t1: TextBlock {
+    content: @md # Dashboard for Public Activities;;
+  }
+  block t2: TextBlock {
+    content: @md This dashboard provides insights into public activities over time, including different metrics associated with these activities.;;
+  }
+  block f1: FilterBlock {
+    label: 'Filter by Created At'
+    type: 'field'
+    source: FieldFilterSource {
+      dataset: test_ds_24
+      field: ref('public_activities', 'created_at')
+    }
     default {
       operator: 'is'
-      value: 'default'
+      value: []
+    }
+  }
+  block v1: VizBlock {
+    label: 'KPI Count of Activities'
+    viz: MetricKpi {
+      dataset: test_ds_24
+      value: 'count_id'
+    }
+    settings {
+      hide_label: true
     }
   }
   block v2: VizBlock {
-    label: 'test_11'
-    viz: DataTable {
-      dataset: test
-      fields: [
-        VizFieldFull {
-          ref: ref('public_activities', 'recipient_type')
-          format {
-            type: 'text'
-          }
-        },
-        VizFieldFull {
-          ref: ref('public_activities', 'updated_at')
-          format {
-            type: 'datetime'
-          }
+    label: 'Activities Over Time'
+    viz: LineChart {
+      dataset: test_ds_24
+      x_axis: ref('public_activities', 'created_at')
+      y_axis {
+        series {
+          field: 'ahihi'
         }
-      ]
+        series {
+          field: 'edit_custom_metric'
+        }
+      }
       settings {
-        show_row_number: true
-  // aggregate_awareness {
-  //   enabled: true
-  //   debug_comments: true
-  // }
+        legend_label: 'hidden'
       }
     }
   }
   block v3: VizBlock {
-    label: 'test_ds_2_nha'
+    label: 'Data Table of Public Activities'
     viz: DataTable {
       dataset: test_ds_24
       fields: [
-        VizFieldFull {
-          ref: 'edit_custom_metric'
-          format {
-            type: 'number'
-            pattern: 'inherited'
-          }
-        }
+        ref('public_activities', 'id'),
+        ref('public_activities', 'created_at'),
+        ref('public_activities', 'owner_id'),
+        'count_id'
       ]
-      settings {
-        show_row_number: true
-  // aggregate_awareness {
-  //   enabled: true
-  //   debug_comments: true
-  // }
-      }
     }
   }
-  block v4: VizBlock {
-    label: 'cook nha be oi'
-    viz: DataTable {
-      dataset: test_ds_24
-      fields: [
-        VizFieldFull {
-          ref: ref('public_activities', 'owner_id')
-          format {
-            type: 'number'
-          }
+  interactions: [
+    FilterInteraction {
+      from: 'f1'
+      to: [
+        CustomMapping {
+          block: [
+            'v1',
+            'v2',
+            'v3'
+          ]
+          disabled: true
         }
       ]
-      settings {
-        show_row_number: true
-        aggregate_awareness {
-          enabled: true
-          debug_comments: true
-        }
-      }
-    }
-  }
-  block v5: VizBlock {
-    label: ' checking nha 12121'
-    description: @md checking nha 1212121
-;;
-    viz: DataTable {
-      dataset: test_ds_24
-      fields: [
-        VizFieldFull {
-          ref: 'count_id'
-          format {
-            type: 'number'
-            pattern: 'inherited'
-          }
+    },
+    FilterInteraction {
+      from: 'v1'
+      to: [
+        CustomMapping {
+          block: [
+            'v2',
+            'v3'
+          ]
+          disabled: true
         }
       ]
-      settings {
-        show_row_number: true
-        aggregate_awareness {
-          enabled: true
-          debug_comments: true
+    },
+    FilterInteraction {
+      from: 'v2'
+      to: [
+        CustomMapping {
+          block: [
+            'v1',
+            'v3'
+          ]
+          disabled: true
         }
-      }
+      ]
+    },
+    FilterInteraction {
+      from: 'v3'
+      to: [
+        CustomMapping {
+          block: [
+            'v1',
+            'v2'
+          ]
+          disabled: true
+        }
+      ]
     }
-  }
-  block t1: TextBlock {
-    content: @md hihih, edit dc roi ne;;
-  }
+  ]
   view: CanvasLayout {
     label: 'View 1'
-    width: 1240
-    height: 1330
+    height: 560
+    block f1 {
+      position: pos(30, 160, 300, 80)
+      layer: 1
+    }
     block t1 {
-      position: pos(80, 40, 283, 40)
+      position: pos(30, 30, 1140, 60)
+      layer: 1
+    }
+    block t2 {
+      position: pos(30, 90, 1140, 60)
+      layer: 1
+    }
+    block v1 {
+      position: pos(30, 250, 370, 300)
+      layer: 1
     }
     block v2 {
-      position: pos(190, 180, 400, 300)
+      position: pos(410, 250, 370, 300)
+      layer: 1
     }
     block v3 {
-      position: pos(780, 310, 400, 300)
-    }
-    block v4 {
-      position: pos(50, 570, 400, 300)
-    }
-    block v5 {
-      position: pos(650, 820, 400, 300)
-    }
-    block filter_block {
-      position: pos(710, 80, 400, 80)
+      position: pos(790, 250, 370, 300)
+      layer: 1
     }
   }
 }
