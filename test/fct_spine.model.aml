@@ -1,0 +1,40 @@
+Model fct_spine {
+  type: 'table'
+  label: 'Signal core'
+  description: 'update testing'
+  data_source_name: 'development_1'
+  
+  dimension bin_end_at {
+    label: 'Id'
+    type: 'number'
+    hidden: false
+    definition: @sql {{ #SOURCE.id }};;
+  }
+  dimension bin_start_at {
+    label: 'Id'
+    type: 'number'
+    hidden: false
+    definition: @sql {{ #SOURCE.id }};;
+  }
+  dimension max_signal_at {
+    label: 'Id'
+    type: 'number'
+    hidden: false
+    definition: @sql {{ #SOURCE.id }};;
+  }
+  dimension min_signal_at {
+    label: 'Id'
+    type: 'number'
+    hidden: false
+    definition: @sql {{ #SOURCE.id }};;
+  }
+  dimension signal_at {
+    label: 'Id'
+    type: 'number'
+    hidden: false
+    definition: @sql {{ #SOURCE.id }};;
+  }
+
+  owner: 'admin@domain.com'
+  table_name: '"public"."activities"'
+}

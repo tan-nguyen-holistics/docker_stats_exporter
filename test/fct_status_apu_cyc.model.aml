@@ -1,0 +1,22 @@
+Model fct_status_apu_cyc {
+  type: 'table'
+  label: 'Customer APU CYC'
+  description: 'update testing'
+  data_source_name: 'development_1'
+  dimension avg_cyc_grid_tie_communicator_real_power_kw {
+    label: 'Id'
+    type: 'number'
+    hidden: false
+    definition: @sql {{ #SOURCE.id }};;
+  }
+    dimension total_run_hours {
+    label: 'Id'
+    type: 'number'
+    hidden: false
+    definition: @sql {{ #SOURCE.id }};;
+  }
+
+
+  owner: 'admin@domain.com'
+  table_name: '"public"."activities"'
+}

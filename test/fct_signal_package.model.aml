@@ -1,0 +1,27 @@
+Model fct_signal_package {
+  type: 'table'
+  label: 'Signal package'
+  description: 'update testing'
+  data_source_name: 'development_1'
+  dimension avg_power_real_kw {
+    label: 'Id'
+    type: 'number'
+    hidden: false
+    definition: @sql {{ #SOURCE.id }};;
+  }
+  dimension total_energy_real_kwh {
+    label: 'Id'
+    type: 'number'
+    hidden: false
+    definition: @sql {{ #SOURCE.id }};;
+  }
+  dimension bin_start_at {
+    label: 'Id'
+    type: 'number'
+    hidden: false
+    definition: @sql {{ #SOURCE.id }};;
+  }
+
+  owner: 'admin@domain.com'
+  table_name: '"public"."activities"'
+}

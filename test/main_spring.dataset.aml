@@ -1,0 +1,12 @@
+Dataset main_spring {
+  label: 'Main Spring'
+  description: '12121'
+  data_source_name: 'development_1'
+  models: [
+    fct_signal_core,
+    fct_signal_package
+  ]
+  relationships: [
+  ]
+  owner: 'admin@domain.com'
+}

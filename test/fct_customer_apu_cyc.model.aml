@@ -1,0 +1,15 @@
+Model fct_customer_apu_cyc {
+  type: 'table'
+  label: 'Customer APU CYC'
+  description: 'update testing'
+  data_source_name: 'development_1'
+  dimension total_fuel_consumption_mmbtu_hhv {
+    label: 'Id'
+    type: 'number'
+    hidden: false
+    definition: @sql {{ #SOURCE.id }};;
+  }
+  
+  owner: 'admin@domain.com'
+  table_name: '"public"."activities"'
+}
