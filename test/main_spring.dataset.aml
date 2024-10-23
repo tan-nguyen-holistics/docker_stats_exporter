@@ -1,13 +1,21 @@
+// fct_signal_core,
+// fct_signal_package
+
+
 Dataset main_spring {
   label: 'Main Spring'
   description: '12121'
   data_source_name: 'development_1'
   models: [
-    fct_signal_core,
-    fct_signal_package
+    fct_customer_apu_cyc,
+    fct_spine,
+    fct_status_apu_cyc,
+    fct_customer_package
+  // fct_signal_core,
+  // fct_signal_package
   ]
   relationships: [
-    relationship(fct_signal_core.avg_cyc_grid_tie_communicator_real_power_kw > fct_signal_package.bin_start_at, true)
+  // relationship(fct_signal_core.avg_cyc_grid_tie_communicator_real_power_kw > fct_signal_package.bin_start_at, true)
   ]
   owner: 'admin@domain.com'
 }
