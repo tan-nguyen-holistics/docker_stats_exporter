@@ -7,6 +7,7 @@ Dataset main_spring {
     fct_signal_package
   ]
   relationships: [
+    relationship(fct_signal_core.avg_cyc_grid_tie_communicator_real_power_kw > fct_signal_package.bin_start_at, true)
   ]
   owner: 'admin@domain.com'
 }
