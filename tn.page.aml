@@ -109,7 +109,7 @@ Dashboard tn_dashboard_11 {
       position: pos(110, 30, 150, 70)
     }
     block v1 {
-      position: pos(640, 250, 400, 300)
+      position: pos(780, 250, 400, 300)
     }
     block v2 {
       position: pos(210, 250, 400, 300)
