@@ -118,7 +118,7 @@ Dashboard tn_dashboard_11 {
       position: pos(240, 610, 400, 300)
     }
     block source_filter_1 {
-      position: pos(710, 50, 300, 80)
+      position: pos(790, 50, 300, 80)
     }
     block source_filter_2 {
       position: pos(160, 120, 540, 70)
