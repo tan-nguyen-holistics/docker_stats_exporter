@@ -1,5 +1,5 @@
 Dashboard tn_dashboard_11 {
-  title: 'aba saddsa'
+  title: '12121 21'
   block source_filter_1: FilterBlock {
     label: 'Uhuhu filter'
     type: 'field'
@@ -112,7 +112,7 @@ Dashboard tn_dashboard_11 {
       position: pos(750, 390, 400, 300)
     }
     block v2 {
-      position: pos(170, 320, 400, 300)
+      position: pos(30, 130, 400, 300)
     }
     block v3 {
       position: pos(90, 630, 400, 300)
