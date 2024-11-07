@@ -1,5 +1,5 @@
 Dashboard tn_dashboard_11 {
-  title: '1231 fdsafdsa'
+  title: 'aba saddsa'
   block source_filter_1: FilterBlock {
     label: 'Uhuhu filter'
     type: 'field'
