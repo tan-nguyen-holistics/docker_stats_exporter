@@ -118,10 +118,10 @@ Dashboard tn_dashboard_11 {
       position: pos(240, 610, 400, 300)
     }
     block source_filter_1 {
-      position: pos(710, 180, 300, 80)
+      position: pos(770, 170, 300, 80)
     }
     block source_filter_2 {
-      position: pos(310, 50, 540, 70)
+      position: pos(360, 50, 540, 70)
     }
   }
   theme: H.themes.oasis
