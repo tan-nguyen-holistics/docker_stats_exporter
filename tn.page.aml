@@ -1,5 +1,5 @@
 Dashboard tn_dashboard_11 {
-  title: 'edit tuot o tren day ne 121211'
+  title: 'edit o tren day nha'
   block source_filter_1: FilterBlock {
     label: 'Uhuhu filter'
     type: 'field'
