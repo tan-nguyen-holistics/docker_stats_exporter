@@ -23,7 +23,7 @@ Dashboard tn_dashboard_11 {
     }
   }
   block t1: TextBlock {
-    content: @md edit o duoi nay ne 1212121;;
+    content: @md alo a dang edit nha;;
   }
   block v1: VizBlock {
     label: 'abc'
