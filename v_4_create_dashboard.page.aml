@@ -1,7 +1,7 @@
 Dashboard v_4_create_dashboard {
   title: 'v4 - create dashboard'
   block title: TextBlock {
-    content: @md test thu xiu nha;;
+    content: @md test thu xiu nha fsdfdsfds asadsdsa;;
   }
   block guide: TextBlock {
     content: @md <div class="flex">
@@ -30,7 +30,7 @@ Dashboard v_4_create_dashboard {
     height: 840
     grid_size: 20
     block guide {
-      position: pos(0, 120, 1160, 660)
+      position: pos(-80, 440, 1160, 660)
     }
     block title {
       position: pos(20, 20, 1160, 120)
