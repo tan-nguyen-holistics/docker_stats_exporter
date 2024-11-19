@@ -30,7 +30,7 @@ Dashboard v_4_create_dashboard {
     height: 840
     grid_size: 20
     block guide {
-      position: pos(20, 160, 1160, 660)
+      position: pos(100, 400, 1160, 660)
     }
     block title {
       position: pos(20, 20, 1160, 120)
