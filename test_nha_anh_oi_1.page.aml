@@ -34,7 +34,7 @@ Dashboard test_nha_anh_oi_1 {
       position: pos(20, 160, 1160, 660)
     }
     block title {
-      position: pos(20, 20, 1160, 120)
+      position: pos(-340, 140, 1160, 120)
     }
   }
   theme: H.themes.classic
