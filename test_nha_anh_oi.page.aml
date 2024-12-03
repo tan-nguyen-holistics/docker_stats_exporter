@@ -1,8 +1,7 @@
 Dashboard test_nha_anh_oi {
   title: 'test nha anh oi'
   block title: TextBlock {
-    content: @md # Your title goes here
-<font color="#D2D5DF">(Double click to edit)</font>;;
+    content: @md choi oi cai qq gi day;;
   }
   block guide: TextBlock {
     content: @md <div class="flex">
