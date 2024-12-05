@@ -6,6 +6,7 @@ Dashboard v_4_creation_with_viz {
   block guide: test_nha_anh_oi.block.guide
   block v1: VizBlock {
     label: 'test viz'
+    description: 'abc xyz'
     viz: DataTable {
       dataset: test_ds_24
       fields: [
@@ -25,7 +26,6 @@ Dashboard v_4_creation_with_viz {
       }
     }
   }
-  interactions: []
   view: CanvasLayout {
     label: 'View 1'
     height: 840
@@ -41,5 +41,4 @@ Dashboard v_4_creation_with_viz {
     }
   }
   theme: H.themes.classic
-}
-// trigger deployment, alo, last time
+}// trigger deployment, alo, last time
