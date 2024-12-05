@@ -46,6 +46,98 @@ Dashboard v_4_create_dashboard {
       }
     }
   }
+  block v2: VizBlock {
+    label: 'abc xyz'
+    viz: DataTable {
+      dataset: main_spring
+      fields: [
+        VizFieldFull {
+          ref: ref('fct_customer_apu_cyc', 'total_fuel_consumption_mmbtu_hhv')
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        },
+        VizFieldFull {
+          ref: ref('fct_spine', 'bin_end_at')
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        },
+        VizFieldFull {
+          ref: ref('fct_spine', 'bin_start_at')
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        },
+        VizFieldFull {
+          ref: ref('fct_spine', 'max_signal_at')
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        },
+        VizFieldFull {
+          ref: ref('fct_spine', 'min_signal_at')
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        },
+        VizFieldFull {
+          ref: ref('fct_status_apu_cyc', 'avg_cyc_grid_tie_communicator_real_power_kw')
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        },
+        VizFieldFull {
+          ref: ref('fct_spine', 'signal_at')
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        },
+        VizFieldFull {
+          ref: ref('fct_status_apu_cyc', 'total_run_hours')
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        },
+        VizFieldFull {
+          ref: ref('fct_customer_package', 'avg_power_real_kw')
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        },
+        VizFieldFull {
+          ref: ref('fct_customer_package', 'total_energy_real_kwh')
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        },
+        VizFieldFull {
+          ref: ref('fct_spine', 'bin_start_at')
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
   view: CanvasLayout {
     label: 'View 1'
     height: 840
