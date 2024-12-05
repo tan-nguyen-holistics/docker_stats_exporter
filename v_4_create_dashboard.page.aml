@@ -24,7 +24,28 @@ Dashboard v_4_create_dashboard {
       </div>
     </div>;;
   }
-  interactions: []
+  block v1: VizBlock {
+    label: 'test'
+    viz: DataTable {
+      dataset: test_ds_24
+      fields: [
+        VizFieldFull {
+          ref: 'count_id'
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
   view: CanvasLayout {
     label: 'View 1'
     height: 840
