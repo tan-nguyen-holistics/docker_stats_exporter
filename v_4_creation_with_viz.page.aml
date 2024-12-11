@@ -3,17 +3,22 @@ Dashboard v_4_creation_with_viz {
   block title: TextBlock {
     content: @md test thu xiu nha;;
   }
-  block guide: test_nha_anh_oi.block.guide
   block v1: VizBlock {
-    label: 'test viz'
-    description: 'abc xyz'
+    label: 'test'
     viz: DataTable {
       dataset: test_ds_24
       fields: [
         VizFieldFull {
-          ref: 'abc_metric'
+          ref: ref('public_activities', 'recipient_type')
           format {
-            type: 'date'
+            type: 'text'
+          }
+        },
+        VizFieldFull {
+          ref: 'count_id'
+          format {
+            type: 'number'
+            pattern: 'inherited'
           }
         }
       ]
@@ -30,15 +35,13 @@ Dashboard v_4_creation_with_viz {
     label: 'View 1'
     height: 840
     grid_size: 20
-    block v1 {
-      position: pos(120, 240, 400, 300)
-    }
-    block guide {
-      position: pos(20, 160, 1160, 660)
-    }
     block title {
       position: pos(20, 20, 1160, 120)
     }
+    block v1 {
+      position: pos(80, 340, 400, 300)
+      layer: 1
+    }
   }
   theme: H.themes.classic
-}// trigger deployment, alo, last time
+}
