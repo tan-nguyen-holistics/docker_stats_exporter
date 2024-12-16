@@ -1,0 +1,26 @@
+Dashboard reuse_block {
+  title: 'Reuse Block'
+  description: ''''''
+
+  block title: TextBlock {
+    content: @md # Your title goes here
+<font color="#D2D5DF">(Double click to edit)</font>;;
+  }
+
+  block reuse: v_4_create_dashboard.block.v2
+
+  view: CanvasLayout {
+    label: 'View 1'
+    height: 660
+    grid_size: 20
+    block title {
+      position: pos(20, 20, 800, 140)
+    }
+    block reuse {
+      position: pos(40, 200, 400, 300)
+    }
+    width: 860
+  }
+
+  theme: H.themes.classic
+}
