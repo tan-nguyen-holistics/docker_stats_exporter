@@ -1,10 +1,8 @@
 Dashboard reuse_block {
   title: 'Reuse Block'
   description: ''''''
-
   block title: TextBlock {
-    content: @md # Your title goes here
-<font color="#D2D5DF">(Double click to edit)</font>;;
+    content: @md choi oi cai qq gi day;;
   }
 
   block reuse: v_4_create_dashboard.block.v2
