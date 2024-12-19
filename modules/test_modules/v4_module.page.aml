@@ -28,6 +28,8 @@ Dashboard untitled_2 {
     </div>;;
   }
 
+  block test: m_co_thay_t_dang_edit_o_day_ko.block.title
+
   view: CanvasLayout {
     label: 'View 1'
     height: 840
@@ -37,6 +39,9 @@ Dashboard untitled_2 {
     }
     block guide {
       position: pos(20, 160, 1160, 660)
+    }
+    block test {
+      position: pos(120, 140, 260, 60)
     }
   }
 
