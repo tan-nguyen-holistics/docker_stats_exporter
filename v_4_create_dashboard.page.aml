@@ -148,6 +148,12 @@ Dashboard v_4_create_dashboard {
     block title {
       position: pos(20, 20, 1160, 120)
     }
+    block v2 {
+      position: pos(300, 440, 400, 300)
+    }
+    block v1 {
+      position: pos(120, 180, 400, 300)
+    }
   }
   theme: H.themes.classic
 }
