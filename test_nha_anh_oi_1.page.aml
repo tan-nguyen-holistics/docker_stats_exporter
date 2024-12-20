@@ -51,7 +51,7 @@ Dashboard test_nha_anh_oi_1 {
     height: 840
     grid_size: 20
     block guide {
-      position: pos(20, 160, 1160, 660)
+      position: pos(-420, 360, 1160, 660)
     }
     block title {
       position: pos(-340, 140, 1160, 120)
