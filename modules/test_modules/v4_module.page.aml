@@ -1,5 +1,5 @@
 Dashboard untitled_2 {
-  title: 'v4 module page'
+  title: 'test module dashboard '
   description: '''111'''
 
   block title: TextBlock {
