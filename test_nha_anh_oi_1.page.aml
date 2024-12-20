@@ -1,5 +1,5 @@
 Dashboard test_nha_anh_oi_1 {
-  title: 'test nha anh oi'
+  title: '1212121'
   block title: TextBlock {
     content: @md # Your title goes here
 <font color="#D2D5DF">(Double click to edit)</font>;;
@@ -25,7 +25,6 @@ Dashboard test_nha_anh_oi_1 {
       </div>
     </div>;;
   }
-  interactions: []
   view: CanvasLayout {
     label: 'View 1'
     height: 840
