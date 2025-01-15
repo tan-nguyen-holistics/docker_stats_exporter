@@ -1,5 +1,5 @@
 Dashboard test_nha_anh_oi_1 {
-  title: 'test nha anh oi'
+  title: 'dasffads'
   block title: TextBlock {
     content: @md # Your title goes here
 <font color="#D2D5DF">(Double click to edit)</font>;;
@@ -25,16 +25,39 @@ Dashboard test_nha_anh_oi_1 {
       </div>
     </div>;;
   }
-  interactions: []
+  block v1: VizBlock {
+    label: 'aSD'
+    viz: DataTable {
+      dataset: test_ds_24
+      fields: [
+        VizFieldFull {
+          ref: 'abc_metric'
+          format {
+            type: 'date'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
   view: CanvasLayout {
     label: 'View 1'
     height: 840
     grid_size: 20
     block guide {
-      position: pos(20, 160, 1160, 660)
+      position: pos(20, 500, 1160, 660)
     }
     block title {
       position: pos(-340, 140, 1160, 120)
+    }
+    block v1 {
+      position: pos(380, 20, 400, 300)
     }
   }
   theme: H.themes.classic
