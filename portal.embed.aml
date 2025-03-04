@@ -1,0 +1,24 @@
+EmbedPortal test_poral {
+  objects: [
+    EmbedDashboard {
+    dashboard: test_nha_anh_oi
+    filters: [
+      EmbedDashboardFilter {
+        filter: test_nha_anh_oi.block.f1
+        default_condition: Condition {
+          operator: "is"
+          value: "abc"
+        }
+      }
+    ]
+  },
+  EmbedDataset {
+    dataset: users
+  }
+  ]
+
+  settings {
+    enable_export_data: false
+  }
+
+}
