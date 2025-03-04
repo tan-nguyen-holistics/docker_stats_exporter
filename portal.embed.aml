@@ -1,4 +1,4 @@
-EmbedPortal test_poral {
+EmbedPortal test_portal {
   objects: [
     EmbedDashboard {
     dashboard: test_nha_anh_oi
