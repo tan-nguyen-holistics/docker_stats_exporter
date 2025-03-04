@@ -37,6 +37,18 @@ Dashboard test_nha_anh_oi {
       }
     }
   }
+  block f3: FilterBlock {
+    label: 'test new'
+    type: 'field'
+    source: FieldFilterSource {
+      dataset: test
+      field: ref('public_activities', 'key')
+    }
+    default {
+      operator: 'is'
+      value: []
+    }
+  }
   view: CanvasLayout {
     label: 'View 1'
     height: 960
@@ -52,6 +64,10 @@ Dashboard test_nha_anh_oi {
     block v1 {
       position: pos(700, 20, 400, 300)
       layer: 3
+    }
+    block f3 {
+      position: pos(20, 200, 300, 100)
+      layer: 4
     }
   }
   theme: H.themes.classic
