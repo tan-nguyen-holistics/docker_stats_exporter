@@ -1,8 +1,7 @@
 Dashboard public_org_1_user_1 {
   title: 'public - org 1 -user 1'
   block title: TextBlock {
-    content: @md # Your title goes here
-<font color="#D2D5DF">(Double click to edit)</font>;;
+    content: @md update tiltle;;
   }
   block guide: TextBlock {
     content: @md <div class="flex">
