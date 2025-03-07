@@ -1,6 +1,6 @@
 Dashboard module_dashboard {
-  title: 'test module dashboard '
-  description: '''111'''
+  title: 'test module dashb21211221 oard'
+  description: '111'
 
   block title: TextBlock {
     content: @md # Your title goes here
