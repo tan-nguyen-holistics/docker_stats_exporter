@@ -1,10 +1,9 @@
 Dashboard untitled_2 {
   title: 'test module dashboard   111 12121 v2222 1211423342 221'
   description: '111'
-
   block title: TextBlock {
     content: @md # Your title goes here
-<font color="#D2D5DF">(Double click to edit)</font>;;
+<font color="#D2D5DF">(Double click to edit)</font> 12212112;;
   }
 
   block reuse: v_4_create_dashboard.block.v2
