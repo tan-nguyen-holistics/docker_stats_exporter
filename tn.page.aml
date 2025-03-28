@@ -114,6 +114,36 @@ Dashboard tn_dashboard_11 {
       }
     }
   }
+  block v4: VizBlock {
+    label: 'activities per user'
+    viz: DataTable {
+      dataset: test
+      fields: [
+        VizFieldFull {
+          ref: ref('e_users', 'id')
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        },
+        VizFieldFull {
+          ref: ref('public_activities', 'id')
+          aggregation: 'count'
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
   view: CanvasLayout {
     label: 'View 1'
     width: 1240
@@ -135,6 +165,10 @@ Dashboard tn_dashboard_11 {
     }
     block source_filter_2 {
       position: pos(380, 60, 540, 70)
+    }
+    block v4 {
+      position: pos(10, 10, 400, 300)
+      layer: 1
     }
   }
   theme: H.themes.oasis

@@ -1,3 +1,0 @@
-Dashboard extend = m_co_thay_t_dang_edit_o_day_ko.extend({
-  title: 'This is an extended dashboard'
-})
