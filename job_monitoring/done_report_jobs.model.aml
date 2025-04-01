@@ -38,9 +38,9 @@ Model done_report_jobs {
   owner: 'scott.bui@holistics.io'
   query: @sql
     with t(id, name, tenant_id, created_at, dashboard_title, data_source_id) as (
-      values(1, 'alice', 1, '2020-01-01', 'a', DS_ID1),
-        (2, 'foo', 1, '2020-02-04', 'b', DS_ID2),
-        (3, 'bar', 1, '2020-02-02', 'b', DS_ID1),
+      values(1, 'alice', 1, '2020-01-01', 'a', '3'),
+        (2, 'foo', 1, '2020-02-04', 'b', '1'),
+        (3, 'bar', 1, '2020-02-02', 'b', '3'),
         (4, 'foo', 2, '2020-01-03', 'd', -1),
         (5, 'cisco', 2, '2020-04-01', 'e', -1)
     )
