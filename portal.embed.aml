@@ -23,6 +23,6 @@ EmbedPortal test_portal {
 
   settings {
     enable_export_data: false
+    default_timezone: 'Asia/Bangkok'
   }
-
 }
