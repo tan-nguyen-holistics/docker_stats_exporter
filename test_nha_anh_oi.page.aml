@@ -71,4 +71,8 @@ Dashboard test_nha_anh_oi {
     }
   }
   theme: H.themes.classic
+  settings {
+    timezone: 'Europe/London'
+    cache_duration: 1440
+  }
 }
