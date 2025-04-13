@@ -1,5 +1,5 @@
 Dashboard test_111111 {
-  title: 'test 111111 '
+  title: 'de test cai nha bruh'
   block title: TextBlock {
     content: @md # Your title goes here
 <font color="#D2D5DF">(Double click to edit)</font>;;
@@ -38,4 +38,7 @@ Dashboard test_111111 {
     }
   }
   theme: H.themes.classic
+  settings {
+    timezone: 'Asia/Bangkok'
+  }
 }
