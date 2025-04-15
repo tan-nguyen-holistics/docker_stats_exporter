@@ -1,5 +1,5 @@
 Dashboard untitled {
-  title: 'test thu nha ban'
+  title: 'test thu nh 12312a ban'
   block title: TextBlock {
     content: @md # Your title goes here
 <font color="#D2D5DF">(Double click to edit)</font>;;
@@ -25,6 +25,9 @@ Dashboard untitled {
       </div>
     </div>;;
   }
+  block t1: TextBlock {
+    content: @md testststs;;
+  }
   interactions: []
   view: CanvasLayout {
     label: 'View 1'
@@ -36,6 +39,13 @@ Dashboard untitled {
     block title {
       position: pos(20, 20, 1160, 120)
     }
+    block t1 {
+      position: pos(20, 840, 140, 60)
+      layer: 1
+    }
   }
   theme: H.themes.classic
+  settings {
+    timezone: 'Asia/Bangkok'
+  }
 }
