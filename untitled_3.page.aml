@@ -2,7 +2,7 @@ Dashboard untitled_3 {
   title: 'Untitled'
   block title: TextBlock {
     content: @md # Your title goes here
-<font color="#D2D5DF">(Double click to edit)</font>;;
+<font color="#D2D5DF">(Double click to edit)</font>123123;;
   }
   block guide: TextBlock {
     content: @md <div class="flex">
