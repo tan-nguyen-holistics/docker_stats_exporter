@@ -1,0 +1,55 @@
+Model done_report_jobs {
+  type: 'query'
+  label: 'Done Report Jobs'
+  description: ''
+  data_source_name: 'development_1'
+  dimension id {
+    label: 'Job Id'
+    type: 'number'
+    hidden: false
+    definition: @sql {{ #SOURCE.id }};;
+  }
+  dimension name {
+    label: 'Name'
+    type: 'text'
+    hidden: false
+    definition: @sql {{ #SOURCE.name }};;
+  }
+  dimension dashboard_title {
+    label: 'Dashboard title'
+    type: 'text'
+    hidden: false
+    definition: @sql {{ #SOURCE.dashboard_title }};;
+  }
+
+  param tenant_id_param {
+    label: 'Tenant ID'
+    type: 'number'
+  }
+  param data_source_id_param {
+    label: 'Data Source ID'
+    type: 'number'
+  }
+  param can_viewer_monitor_job_queues { // dummy param for generic permission rules
+    label: 'Can viewer monitor job queues'
+    type: 'truefalse'
+  }
+
+  owner: 'scott.bui@holistics.io'
+  query: @sql
+    with t(id, name, tenant_id, created_at, dashboard_title, data_source_id) as (
+      values(1, 'alice', 1, '2020-01-01', 'a', '3'),
+        (2, 'foo', 1, '2020-02-04', 'b', '1'),
+        (3, 'bar', 1, '2020-02-02', 'b', '3'),
+        (4, 'foo', 2, '2020-01-03', 'd', -1),
+        (5, 'cisco', 2, '2020-04-01', 'e', -1)
+    )
+    select id, name, tenant_id, created_at::timestamp, dashboard_title
+    from t
+    WHERE
+      {% filter(tenant_id_param) %} tenant_id {% end %}
+      AND {% filter(data_source_id_param) %} data_source_id {% end %}
+  ;;
+  models: [
+  ]
+}

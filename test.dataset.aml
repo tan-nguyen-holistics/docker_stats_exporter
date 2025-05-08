@@ -1,4 +1,8 @@
-Model e_users = public_users.extend({  description: 'extend_user' })
+Model e_users = public_users.extend(
+  {
+    description: 'extend_user'
+  }
+)
 
 Dataset test {
   label: 'Extend models'
@@ -12,6 +16,10 @@ Dataset test {
   ]
   relationships: [
     relationship(public_activities.owner_id > e_users.id, true)
+    ,
+    relationship(alo.tenant_id - e_users.tenant_id, true)
+    ,
+    relationship(e_users.id > alo.tenant_id, true)
   ]
   owner: 'admin@domain.com'
 }

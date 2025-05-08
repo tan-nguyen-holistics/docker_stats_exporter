@@ -332,4 +332,9 @@ Model test_query_model {
   models: [
     public_tenants_1
   ]
+
+  persistence: FullPersistence {
+    schema: 'persisted'
+    // view_name: ''
+  }
 }

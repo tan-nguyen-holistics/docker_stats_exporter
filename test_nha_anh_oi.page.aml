@@ -1,0 +1,85 @@
+Dashboard test_nha_anh_oi {
+  title: 'test nha anh oi'
+  block f1: FilterBlock {
+    label: 'abc'
+    type: 'text'
+    default {
+      operator: 'is'
+      value: []
+    }
+  }
+  block f2: FilterBlock {
+    label: 'test_filter'
+    type: 'text'
+    default {
+      operator: 'is'
+      value: []
+    }
+  }
+  block v1: VizBlock {
+    label: 'test_123'
+    viz: DataTable {
+      dataset: users
+      fields: [
+        VizFieldFull {
+          ref: ref('public_users', 'name')
+          format {
+            type: 'text'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
+  block f3: FilterBlock {
+    label: 'test new'
+    type: 'field'
+    source: FieldFilterSource {
+      dataset: test
+      field: ref('public_activities', 'key')
+    }
+    default {
+      operator: 'is'
+      value: []
+    }
+  }
+  block t1: TextBlock {
+    content: @md abc xyz;;
+  }
+  view: CanvasLayout {
+    label: 'View 1'
+    height: 960
+    grid_size: 20
+    block f1 {
+      position: pos(40, 80, 300, 100)
+      layer: 1
+    }
+    block f2 {
+      position: pos(380, 80, 300, 100)
+      layer: 2
+    }
+    block v1 {
+      position: pos(700, 20, 400, 300)
+      layer: 3
+    }
+    block f3 {
+      position: pos(20, 200, 300, 100)
+      layer: 4
+    }
+    block t1 {
+      position: pos(160, 460, 280, 140)
+      layer: 5
+    }
+  }
+  theme: H.themes.classic
+  settings {
+    timezone: 'Europe/London'
+    cache_duration: 1440
+  }
+}
