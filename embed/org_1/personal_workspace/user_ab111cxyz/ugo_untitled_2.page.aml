@@ -124,6 +124,30 @@ Dashboard ugo_untitled_2 {
       }
     }
   }
+  block v5: VizBlock {
+    label: 'dfas'
+    viz: DataTable {
+      dataset: users
+      theme {
+
+      }
+      fields: [
+        VizFieldFull {
+          ref: ref('public_users', 'name')
+          format {
+            type: 'text'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
   view: CanvasLayout {
     label: 'View 1'
     height: 1480
@@ -149,6 +173,10 @@ Dashboard ugo_untitled_2 {
     block v4 {
       position: pos(440, 1160, 400, 300)
       layer: 4
+    }
+    block v5 {
+      position: pos(20, 1480, 400, 300)
+      layer: 5
     }
     width: 1140
   }
