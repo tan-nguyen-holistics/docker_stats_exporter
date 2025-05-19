@@ -101,7 +101,7 @@ Dashboard ugo_untitled_2 {
   }
   view: CanvasLayout {
     label: 'View 1'
-    height: 840
+    height: 1480
     grid_size: 20
     block guide {
       position: pos(20, 160, 1160, 660)
@@ -121,6 +121,7 @@ Dashboard ugo_untitled_2 {
       position: pos(20, 1160, 400, 300)
       layer: 3
     }
+    width: 1140
   }
   theme: H.themes.classic
 }
