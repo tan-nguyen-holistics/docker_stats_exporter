@@ -25,7 +25,44 @@ Dashboard _213321231312 {
       </div>
     </div>;;
   }
-  interactions: []
+  block v1: VizBlock {
+    label: 'test 2332'
+    viz: DataTable {
+      dataset: test_ds_24
+      theme {
+
+      }
+      fields: [
+        VizFieldFull {
+          ref: ref('public_activities', 'recipient_type')
+          format {
+            type: 'text'
+          }
+        },
+        VizFieldFull {
+          ref: 'count_id'
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        },
+        VizFieldFull {
+          ref: ref('public_activities', 'owner_id3')
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
   view: CanvasLayout {
     label: 'View 1'
     height: 840
@@ -35,6 +72,10 @@ Dashboard _213321231312 {
     }
     block title {
       position: pos(20, 20, 1160, 120)
+    }
+    block v1 {
+      position: pos(20, 840, 400, 300)
+      layer: 1
     }
   }
   theme: H.themes.classic
