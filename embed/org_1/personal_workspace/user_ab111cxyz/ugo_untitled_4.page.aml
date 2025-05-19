@@ -25,7 +25,30 @@ Dashboard ugo_untitled_4 {
       </div>
     </div>;;
   }
-  interactions: []
+  block v1: VizBlock {
+    label: 'test'
+    viz: DataTable {
+      dataset: users
+      theme {
+
+      }
+      fields: [
+        VizFieldFull {
+          ref: ref('public_users', 'name')
+          format {
+            type: 'text'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
   view: CanvasLayout {
     label: 'View 1'
     height: 840
@@ -35,6 +58,10 @@ Dashboard ugo_untitled_4 {
     }
     block title {
       position: pos(20, 20, 1160, 120)
+    }
+    block v1 {
+      position: pos(20, 840, 400, 300)
+      layer: 1
     }
   }
   theme: H.themes.classic
