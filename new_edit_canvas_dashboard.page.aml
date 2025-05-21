@@ -239,4 +239,15 @@ Dashboard new_edit_canvas_dashboard {
     }
   }
   theme: H.themes.classic
+  interactions: [
+    FilterInteraction {
+      from: 'f2'
+      to: [
+        CustomMapping {
+          block: 'v1'
+          disabled: true
+        }
+      ]
+    }
+  ]
 }
