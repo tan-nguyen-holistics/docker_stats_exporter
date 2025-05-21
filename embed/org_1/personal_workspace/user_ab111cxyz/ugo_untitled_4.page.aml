@@ -51,7 +51,7 @@ Dashboard ugo_untitled_4 {
   }
   view: CanvasLayout {
     label: 'View 1'
-    height: 840
+    height: 1160
     grid_size: 20
     block guide {
       position: pos(20, 160, 1160, 660)
