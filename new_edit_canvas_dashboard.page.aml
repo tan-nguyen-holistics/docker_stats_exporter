@@ -157,6 +157,60 @@ Dashboard new_edit_canvas_dashboard {
       }
     }
   }
+  block v6: VizBlock {
+    label: '121'
+    viz: DataTable {
+      dataset: users
+      theme {
+
+      }
+      fields: [
+        VizFieldFull {
+          ref: ref('public_users', 'name')
+          format {
+            type: 'text'
+          }
+        },
+        VizFieldFull {
+          ref: ref('public_users', 'role')
+          format {
+            type: 'text'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
+  block v7: VizBlock {
+    label: 'test'
+    viz: DataTable {
+      dataset: users
+      theme {
+
+      }
+      fields: [
+        VizFieldFull {
+          ref: ref('public_users', 'email3232')
+          format {
+            type: 'text'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
   view: TabLayout {
     label: 'View 1'
     tab tab1: CanvasLayout {
@@ -193,6 +247,14 @@ Dashboard new_edit_canvas_dashboard {
       block v5 {
         position: pos(440, 800, 400, 300)
         layer: 7
+      }
+      block v6 {
+        position: pos(20, 1120, 400, 300)
+        layer: 8
+      }
+      block v7 {
+        position: pos(440, 1120, 400, 300)
+        layer: 9
       }
     }
     tab tab2: CanvasLayout {
@@ -231,9 +293,20 @@ Dashboard new_edit_canvas_dashboard {
           block: [
             'v3',
             'v4',
-            'v5'
+            'v5',
+            'v6',
+            'v7'
           ]
           field: ref('public_users', 'id')
+        }
+      ]
+    },
+    FilterInteraction {
+      from: 'f2'
+      to: [
+        CustomMapping {
+          block: 'v2'
+          field: ref('public_activities', 'id')
         }
       ]
     },
@@ -250,15 +323,15 @@ Dashboard new_edit_canvas_dashboard {
       ]
     },
     FilterInteraction {
-      from: 'f2'
+      from: 'v6'
       to: [
-        CustomMapping {
-          block: [
-            'v2',
-            'v1'
-          ]
-          field: ref('public_activities', 'id')
-        }
+
+      ]
+    },
+    FilterInteraction {
+      from: 'v7'
+      to: [
+
       ]
     }
   ]
