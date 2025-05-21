@@ -187,6 +187,30 @@ Dashboard new_edit_canvas_dashboard {
       }
     }
   }
+  block v7: VizBlock {
+    label: 'test'
+    viz: DataTable {
+      dataset: users
+      theme {
+
+      }
+      fields: [
+        VizFieldFull {
+          ref: ref('public_users', 'email3232')
+          format {
+            type: 'text'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
   view: TabLayout {
     label: 'View 1'
     tab tab1: CanvasLayout {
@@ -228,6 +252,10 @@ Dashboard new_edit_canvas_dashboard {
         position: pos(20, 1120, 400, 300)
         layer: 8
       }
+      block v7 {
+        position: pos(440, 1120, 400, 300)
+        layer: 9
+      }
     }
     tab tab2: CanvasLayout {
       label: 'abc'
@@ -241,12 +269,69 @@ Dashboard new_edit_canvas_dashboard {
   theme: H.themes.classic
   interactions: [
     FilterInteraction {
+      from: 'v1'
+      to: [
+
+      ]
+    },
+    FilterInteraction {
+      from: 'v2'
+      to: [
+
+      ]
+    },
+    FilterInteraction {
+      from: 'v3'
+      to: [
+
+      ]
+    },
+    FilterInteraction {
+      from: 'f1'
+      to: [
+        CustomMapping {
+          block: [
+            'v3',
+            'v4',
+            'v5',
+            'v6',
+            'v7'
+          ]
+          field: ref('public_users', 'id')
+        }
+      ]
+    },
+    FilterInteraction {
       from: 'f2'
       to: [
         CustomMapping {
-          block: 'v1'
-          disabled: true
+          block: 'v2'
+          field: ref('public_activities', 'id')
         }
+      ]
+    },
+    FilterInteraction {
+      from: 'v4'
+      to: [
+
+      ]
+    },
+    FilterInteraction {
+      from: 'v5'
+      to: [
+
+      ]
+    },
+    FilterInteraction {
+      from: 'v6'
+      to: [
+
+      ]
+    },
+    FilterInteraction {
+      from: 'v7'
+      to: [
+
       ]
     }
   ]
