@@ -26,15 +26,26 @@ Dashboard new_edit_canvas_dashboard {
     </div>;;
   }
   interactions: []
-  view: CanvasLayout {
+  view: TabLayout {
     label: 'View 1'
-    height: 840
-    grid_size: 20
-    block guide {
-      position: pos(20, 160, 1160, 660)
+    tab tab1: CanvasLayout {
+      label: 'xyz'
+      height: 840
+      grid_size: 20
+      block guide {
+        position: pos(20, 160, 1160, 660)
+      }
+      block title {
+        position: pos(20, 20, 1160, 120)
+      }
     }
-    block title {
-      position: pos(20, 20, 1160, 120)
+    tab tab2: CanvasLayout {
+      label: 'abc'
+      height: 800
+      grid_size: 20
+      mobile {
+        mode: 'auto'
+      }
     }
   }
   theme: H.themes.classic
