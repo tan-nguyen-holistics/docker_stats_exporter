@@ -103,6 +103,30 @@ Dashboard new_edit_canvas_dashboard {
       value: []
     }
   }
+  block v4: VizBlock {
+    label: 'dfasdfs'
+    viz: DataTable {
+      dataset: users
+      theme {
+
+      }
+      fields: [
+        VizFieldFull {
+          ref: ref('public_users', 'name')
+          format {
+            type: 'text'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
   view: TabLayout {
     label: 'View 1'
     tab tab1: CanvasLayout {
@@ -132,6 +156,10 @@ Dashboard new_edit_canvas_dashboard {
         position: pos(360, 20, 300, 100)
         layer: 5
       }
+      block v4 {
+        position: pos(20, 800, 400, 300)
+        layer: 6
+      }
     }
     tab tab2: CanvasLayout {
       label: 'abc'
@@ -143,39 +171,4 @@ Dashboard new_edit_canvas_dashboard {
     }
   }
   theme: H.themes.classic
-  interactions: [
-    FilterInteraction {
-      from: 'v1'
-      to: [
-
-      ]
-    },
-    FilterInteraction {
-      from: 'v2'
-      to: [
-
-      ]
-    },
-    FilterInteraction {
-      from: 'f1'
-      to: [
-        CustomMapping {
-          block: 'v3'
-          field: ref('public_users', 'id')
-        }
-      ]
-    },
-    FilterInteraction {
-      from: 'f2'
-      to: [
-        CustomMapping {
-          block: [
-            'v1',
-            'v2'
-          ]
-          field: ref('public_activities', 'id')
-        }
-      ]
-    }
-  ]
 }
