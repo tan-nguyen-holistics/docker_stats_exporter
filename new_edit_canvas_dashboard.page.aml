@@ -55,7 +55,7 @@ Dashboard new_edit_canvas_dashboard {
     label: 'View 1'
     tab tab1: CanvasLayout {
       label: 'xyz'
-      height: 840
+      height: 1160
       grid_size: 20
       block guide {
         position: pos(20, 160, 1160, 660)
