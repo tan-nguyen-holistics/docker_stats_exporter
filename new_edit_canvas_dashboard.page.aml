@@ -205,4 +205,61 @@ Dashboard new_edit_canvas_dashboard {
     }
   }
   theme: H.themes.classic
+  interactions: [
+    FilterInteraction {
+      from: 'v1'
+      to: [
+
+      ]
+    },
+    FilterInteraction {
+      from: 'v2'
+      to: [
+
+      ]
+    },
+    FilterInteraction {
+      from: 'v3'
+      to: [
+
+      ]
+    },
+    FilterInteraction {
+      from: 'f1'
+      to: [
+        CustomMapping {
+          block: [
+            'v3',
+            'v4',
+            'v5'
+          ]
+          field: ref('public_users', 'id')
+        }
+      ]
+    },
+    FilterInteraction {
+      from: 'v4'
+      to: [
+
+      ]
+    },
+    FilterInteraction {
+      from: 'v5'
+      to: [
+
+      ]
+    },
+    FilterInteraction {
+      from: 'f2'
+      to: [
+        CustomMapping {
+          block: [
+            'v2',
+            'v1'
+          ]
+          field: ref('public_activities', 'id')
+        }
+      ]
+    }
+  ]
 }
