@@ -127,6 +127,36 @@ Dashboard new_edit_canvas_dashboard {
       }
     }
   }
+  block v5: VizBlock {
+    label: 'fdsdfs'
+    viz: DataTable {
+      dataset: users
+      theme {
+
+      }
+      fields: [
+        VizFieldFull {
+          ref: ref('public_users', 'name')
+          format {
+            type: 'text'
+          }
+        },
+        VizFieldFull {
+          ref: ref('public_users', 'role')
+          format {
+            type: 'text'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
   view: TabLayout {
     label: 'View 1'
     tab tab1: CanvasLayout {
@@ -159,6 +189,10 @@ Dashboard new_edit_canvas_dashboard {
       block v4 {
         position: pos(20, 800, 400, 300)
         layer: 6
+      }
+      block v5 {
+        position: pos(440, 800, 400, 300)
+        layer: 7
       }
     }
     tab tab2: CanvasLayout {
