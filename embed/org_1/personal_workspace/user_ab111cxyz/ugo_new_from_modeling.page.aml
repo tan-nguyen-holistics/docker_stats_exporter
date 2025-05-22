@@ -1,5 +1,5 @@
-Dashboard ugo_create_in_modeling {
-  title: 'Ugo Create In Modeling'
+Dashboard ugo_new_from_modeling {
+  title: 'Ugo New From Modeling'
   
   block title: TextBlock {
     content: @md # Your title goes here
