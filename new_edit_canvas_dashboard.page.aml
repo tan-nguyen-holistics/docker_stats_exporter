@@ -211,6 +211,36 @@ Dashboard new_edit_canvas_dashboard {
       }
     }
   }
+  block v8: VizBlock {
+    label: 'terst'
+    viz: DataTable {
+      dataset: users
+      theme {
+
+      }
+      fields: [
+        VizFieldFull {
+          ref: ref('public_users', 'email3232')
+          format {
+            type: 'text'
+          }
+        },
+        VizFieldFull {
+          ref: ref('public_users', 'reset_password_token')
+          format {
+            type: 'text'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
   view: TabLayout {
     label: 'View 1'
     tab tab1: CanvasLayout {
@@ -255,6 +285,10 @@ Dashboard new_edit_canvas_dashboard {
       block v7 {
         position: pos(440, 1120, 400, 300)
         layer: 9
+      }
+      block v8 {
+        position: pos(20, 1440, 400, 300)
+        layer: 10
       }
     }
     tab tab2: CanvasLayout {
