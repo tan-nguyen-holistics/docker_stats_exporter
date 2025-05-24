@@ -1,0 +1,43 @@
+Dashboard ugo_new_shared_dashboard_from_visualization_1 {
+  title: 'New shared dashboard from visualization'
+  block v1: VizBlock {
+    label: 'test new 2'
+    viz: DataTable {
+      dataset: users
+      theme {
+
+      }
+      fields: [
+        VizFieldFull {
+          ref: ref('public_users', 'id')
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        },
+        VizFieldFull {
+          ref: ref('public_users', 'foreign_id')
+          format {
+            type: 'text'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
+  interactions: []
+  view: CanvasLayout {
+    label: 'View 1'
+    height: 840
+    grid_size: 20
+    block v1 {
+      position: pos(0, 0, 400, 300)
+    }
+  }
+}
