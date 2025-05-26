@@ -1,24 +1,8 @@
 EmbedPortal test_portal {
   objects: [
-    EmbedDashboard {
-    dashboard: test_nha_anh_oi
-    settings: EmbedDashboardSettings  {
-      allow_to_change_dashboard_timezone: true
-      default_timezone: 'Europe/Paris'
-    }
-    filters: [
-      EmbedDashboardFilter {
-        filter: test_nha_anh_oi.block.f1
-        default_condition: Condition {
-          operator: "is"
-          value: "abc"
-        }
-      }
-    ]
-  },
-  EmbedDataset {
-    dataset: users
-  }
+    test_nha_anh_oi,
+    m_co_thay_t_dang_edit_o_day_ko,
+    users,
   ]
 
   settings {
