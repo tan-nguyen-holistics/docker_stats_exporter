@@ -63,6 +63,33 @@ Dashboard _213321231312 {
       }
     }
   }
+  block v2: VizBlock {
+    label: 'Count of Encrypted Password'
+    viz: MetricKpi {
+      dataset: users
+      theme {
+
+      }
+      value: VizFieldFull {
+        ref: ref('public_users', 'encrypted_password')
+        aggregation: 'count'
+        format {
+          type: 'number'
+          pattern: 'inherited'
+        }
+      }
+      settings {
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+        alignment: 'left'
+      }
+    }
+    settings {
+      hide_label: true
+    }
+  }
   view: CanvasLayout {
     label: 'View 1'
     height: 840
@@ -76,6 +103,10 @@ Dashboard _213321231312 {
     block v1 {
       position: pos(20, 840, 400, 300)
       layer: 1
+    }
+    block v2 {
+      position: pos(440, 840, 260, 180)
+      layer: 2
     }
   }
   theme: H.themes.classic
