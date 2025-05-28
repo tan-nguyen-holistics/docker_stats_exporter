@@ -303,6 +303,38 @@ Dashboard new_edit_canvas_dashboard {
       }
     }
   }
+  block v11: VizBlock {
+    label: 'sdasad'
+    viz: DataTable {
+      dataset: test_ds_24
+      theme {
+
+      }
+      fields: [
+        VizFieldFull {
+          ref: 'edit_custom_metric'
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        },
+        VizFieldFull {
+          ref: 'ahihi'
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
   view: TabLayout {
     label: 'View 1'
     tab tab1: CanvasLayout {
@@ -377,7 +409,10 @@ Dashboard new_edit_canvas_dashboard {
       from: 'v9'
       to: [
         CustomMapping {
-          block: 'v10'
+          block: [
+            'v10',
+            'v11'
+          ]
           disabled: true
         }
       ]
@@ -386,7 +421,22 @@ Dashboard new_edit_canvas_dashboard {
       from: 'v10'
       to: [
         CustomMapping {
-          block: 'v9'
+          block: [
+            'v9',
+            'v11'
+          ]
+          disabled: true
+        }
+      ]
+    },
+    FilterInteraction {
+      from: 'v11'
+      to: [
+        CustomMapping {
+          block: [
+            'v9',
+            'v10'
+          ]
           disabled: true
         }
       ]
