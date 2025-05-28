@@ -91,6 +91,42 @@ Dashboard ugo_new_personal_dashboard_from_visualization_2 {
       }
     }
   }
+  block v4: VizBlock {
+    label: 'test 321321'
+    viz: DataTable {
+      dataset: users
+      theme {
+
+      }
+      fields: [
+        VizFieldFull {
+          ref: ref('public_users', 'foreign_id')
+          format {
+            type: 'text'
+          }
+        },
+        VizFieldFull {
+          ref: ref('public_users', 'role')
+          format {
+            type: 'text'
+          }
+        },
+        VizFieldFull {
+          ref: ref('public_users', 'reset_password_token')
+          format {
+            type: 'text'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
   view: CanvasLayout {
     label: 'View 1'
     height: 840
@@ -105,6 +141,10 @@ Dashboard ugo_new_personal_dashboard_from_visualization_2 {
     block v3 {
       position: pos(20, 340, 400, 300)
       layer: 2
+    }
+    block v4 {
+      position: pos(440, 340, 400, 300)
+      layer: 3
     }
   }
   theme: H.themes.classic
