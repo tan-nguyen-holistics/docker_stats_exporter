@@ -245,6 +245,37 @@ Dashboard new_edit_canvas_dashboard {
       }
     }
   }
+  block v14: VizBlock {
+    label: 'sdasad'
+    viz: DataTable {
+      dataset: test_ds_24
+      theme {
+
+      }
+      fields: [
+        VizFieldFull {
+          ref: 'edit_custom_metric'
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        },
+        VizFieldFull {
+          ref: 'abc_metric'
+          format {
+            type: 'date'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
   view: TabLayout {
     label: 'View 1'
     tab tab1: CanvasLayout {
@@ -323,7 +354,8 @@ Dashboard new_edit_canvas_dashboard {
             'v10',
             'v11',
             'v12',
-            'v13'
+            'v13',
+            'v14'
           ]
           disabled: true
         }
@@ -337,7 +369,8 @@ Dashboard new_edit_canvas_dashboard {
             'v9',
             'v11',
             'v12',
-            'v13'
+            'v13',
+            'v14'
           ]
           disabled: true
         }
@@ -351,7 +384,8 @@ Dashboard new_edit_canvas_dashboard {
             'v9',
             'v10',
             'v12',
-            'v13'
+            'v13',
+            'v14'
           ]
           disabled: true
         }
@@ -365,7 +399,8 @@ Dashboard new_edit_canvas_dashboard {
             'v9',
             'v10',
             'v11',
-            'v13'
+            'v13',
+            'v14'
           ]
           disabled: true
         }
@@ -379,7 +414,23 @@ Dashboard new_edit_canvas_dashboard {
             'v9',
             'v10',
             'v11',
-            'v12'
+            'v12',
+            'v14'
+          ]
+          disabled: true
+        }
+      ]
+    },
+    FilterInteraction {
+      from: 'v14'
+      to: [
+        CustomMapping {
+          block: [
+            'v9',
+            'v10',
+            'v11',
+            'v12',
+            'v13'
           ]
           disabled: true
         }
