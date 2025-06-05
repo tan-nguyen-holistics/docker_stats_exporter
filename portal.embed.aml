@@ -5,8 +5,4 @@ EmbedPortal test_portal {
     users,
   ]
 
-  settings {
-    enable_export_data: false
-    default_timezone: 'Asia/Bangkok'
-  }
 }

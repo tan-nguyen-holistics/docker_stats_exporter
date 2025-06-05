@@ -286,15 +286,15 @@ Dashboard new_edit_canvas_dashboard {
         position: pos(40, 240, 1160, 120)
       }
       block v1 {
-        position: pos(40, 480, 400, 300)
+        position: pos(140, 400, 400, 300)
         layer: 1
       }
       block v2 {
-        position: pos(460, 480, 400, 300)
+        position: pos(520, 640, 400, 300)
         layer: 2
       }
       block v3 {
-        position: pos(880, 380, 260, 180)
+        position: pos(680, 400, 260, 180)
         layer: 3
       }
       block f1 {
