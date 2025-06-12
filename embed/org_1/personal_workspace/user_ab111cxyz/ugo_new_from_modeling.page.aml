@@ -1,8 +1,7 @@
 Dashboard ugo_new_from_modeling {
   title: 'Ugo New From Modeling'
-  
   block title: TextBlock {
-    content: @md # Your title goes here
+    content: @md # Em oi co nghe chang tieng chi
 <font color="#D2D5DF">(Double click to edit)</font>;;
   }
   block guide: TextBlock {
@@ -43,5 +42,4 @@ Dashboard ugo_new_from_modeling {
   }
 
   theme: H.themes.vanilla
-
 }
