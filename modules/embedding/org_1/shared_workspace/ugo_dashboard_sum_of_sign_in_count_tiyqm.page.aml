@@ -1,0 +1,40 @@
+Dashboard ugo_dashboard_sum_of_sign_in_count_tiyqm {
+  title: 'Dashboard Sum of Sign In Count'
+  block v1: VizBlock {
+    label: 'Sum of Sign In Count'
+    viz: MetricKpi {
+      dataset: users
+      theme {
+
+      }
+      value: VizFieldFull {
+        ref: ref('public_users', 'sign_in_count')
+        aggregation: 'sum'
+        format {
+          type: 'number'
+          pattern: 'inherited'
+        }
+      }
+      settings {
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+        alignment: 'left'
+      }
+    }
+    settings {
+      hide_label: true
+    }
+  }
+  interactions: []
+  view: CanvasLayout {
+    label: 'View 1'
+    height: 840
+    grid_size: 20
+    block v1 {
+      position: pos(20, 20, 260, 180)
+    }
+  }
+  theme: H.themes.classic
+}
