@@ -4,9 +4,4 @@ EmbedPortal test_portal {
     m_co_thay_t_dang_edit_o_day_ko,
     users,
   ]
-
-  settings {
-    enable_export_data: false
-    default_timezone: 'Asia/Bangkok'
-  }
 }
