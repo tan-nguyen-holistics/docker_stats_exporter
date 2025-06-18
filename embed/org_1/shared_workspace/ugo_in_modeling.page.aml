@@ -1,6 +1,6 @@
 Dashboard ugo_in_modeling {
   title: 'Ugo In Modeling'
-  
+
   block title: TextBlock {
     content: @md # Your title goes here
 <font color="#D2D5DF">(Double click to edit)</font>;;
@@ -26,6 +26,35 @@ Dashboard ugo_in_modeling {
       </div>
     </div>;;
   }
+  block v1: VizBlock {
+    label: 'Untitled Dimension'
+    viz: DataTable {
+      dataset: test_ds_24
+      calculation dimension_e5dc1b1 {
+        label: 'Untitled Dimension'
+        formula: @aql 1;;
+        calc_type: 'dimension'
+        data_type: 'number'
+        model: public_activities
+      }
+      fields: [
+        VizFieldFull {
+          ref: ref('public_activities', 'dimension_e5dc1b1')
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
 
   view: CanvasLayout {
     label: 'View 1'
@@ -37,11 +66,14 @@ Dashboard ugo_in_modeling {
     block guide {
       position: pos(20, 160, 1160, 660)
     }
+    block v1 {
+      position: pos(220, 480, 400, 300)
+      layer: 1
+    }
     mobile {
       mode: 'auto'
     }
   }
 
   theme: H.themes.vanilla
-
 }
