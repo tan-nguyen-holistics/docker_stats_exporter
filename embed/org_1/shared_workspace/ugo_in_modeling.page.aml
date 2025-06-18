@@ -55,6 +55,35 @@ Dashboard ugo_in_modeling {
       }
     }
   }
+  block v3: VizBlock {
+    label: 'Owner Id and Count id'
+    viz: DataTable {
+      dataset: test_ds_24
+      fields: [
+        VizFieldFull {
+          ref: r(public_activities.owner_id3)
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        },
+        VizFieldFull {
+          ref: 'count_id'
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
 
   view: CanvasLayout {
     label: 'View 1'
@@ -70,6 +99,10 @@ Dashboard ugo_in_modeling {
     block v2 {
       position: pos(260, 140, 400, 300)
       layer: 2
+    }
+    block v3 {
+      position: pos(680, 160, 400, 300)
+      layer: 3
     }
     mobile {
       mode: 'auto'
