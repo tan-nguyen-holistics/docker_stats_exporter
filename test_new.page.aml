@@ -1,0 +1,44 @@
+Dashboard test_new {
+  title: 'test new'
+  block title: TextBlock {
+    content: @md # Your title goes here ;;
+  }
+  block v1: VizBlock {
+    label: 'test'
+    viz: DataTable {
+      dataset: users
+      fields: [
+        VizFieldFull {
+          ref: r(public_users.name)
+          format {
+            type: 'text'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
+  interactions: []
+  view: CanvasLayout {
+    label: 'View 1'
+    height: 840
+    grid_size: 20
+    block v1 {
+      position: pos(20, 100, 400, 300)
+      layer: 1
+    }
+    block title {
+      position: pos(20, 20, 1160, 60)
+    }
+    mobile {
+      mode: 'auto'
+    }
+  }
+  theme: H.themes.vanilla
+}
