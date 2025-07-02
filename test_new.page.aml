@@ -1,5 +1,5 @@
 Dashboard test_new {
-  title: 'test new'
+  title: 'abc xyz'
   block title: TextBlock {
     content: @md # Your title goes here ;;
   }
