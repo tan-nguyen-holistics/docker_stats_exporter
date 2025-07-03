@@ -25,19 +25,30 @@ Dashboard test_new {
     }
   }
   interactions: []
-  view: CanvasLayout {
+  view: TabLayout {
     label: 'View 1'
-    height: 840
-    grid_size: 20
-    block v1 {
-      position: pos(20, 100, 400, 300)
-      layer: 1
+    tab tab2: CanvasLayout {
+      label: 'Tab 2'
+      height: 800
+      grid_size: 20
+      mobile {
+        mode: 'auto'
+      }
     }
-    block title {
-      position: pos(20, 20, 1160, 60)
-    }
-    mobile {
-      mode: 'auto'
+    tab tab1: CanvasLayout {
+      label: 'Tab 1'
+      height: 840
+      grid_size: 20
+      block v1 {
+        position: pos(20, 100, 400, 300)
+        layer: 1
+      }
+      block title {
+        position: pos(20, 20, 1160, 60)
+      }
+      mobile {
+        mode: 'auto'
+      }
     }
   }
   theme: H.themes.vanilla
