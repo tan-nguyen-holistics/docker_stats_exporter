@@ -24,7 +24,14 @@ Dashboard test_new {
       }
     }
   }
-  interactions: []
+  block f1: FilterBlock {
+    label: 'Text xyz'
+    type: 'text'
+    default {
+      operator: 'is'
+      value: '1'
+    }
+  }
   view: TabLayout {
     label: 'View 1'
     tab tab2: CanvasLayout {
@@ -64,6 +71,10 @@ Dashboard test_new {
       grid_size: 20
       mobile {
         mode: 'auto'
+      }
+      block f1 {
+        position: pos(180, 220, 300, 100)
+        layer: 1
       }
     }
   }
