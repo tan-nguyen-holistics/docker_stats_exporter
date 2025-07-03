@@ -35,14 +35,6 @@ Dashboard test_new {
         mode: 'auto'
       }
     }
-    tab tab3: CanvasLayout {
-      label: 'Untitled'
-      height: 800
-      grid_size: 20
-      mobile {
-        mode: 'auto'
-      }
-    }
     tab tab1: CanvasLayout {
       label: 'Tab 1'
       height: 840
@@ -54,6 +46,22 @@ Dashboard test_new {
       block title {
         position: pos(20, 20, 1160, 60)
       }
+      mobile {
+        mode: 'auto'
+      }
+    }
+    tab tab3: CanvasLayout {
+      label: 'Untitled'
+      height: 800
+      grid_size: 20
+      mobile {
+        mode: 'auto'
+      }
+    }
+    tab tab4: CanvasLayout {
+      label: 'Untitled'
+      height: 800
+      grid_size: 20
       mobile {
         mode: 'auto'
       }
