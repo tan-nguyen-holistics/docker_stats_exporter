@@ -276,6 +276,26 @@ Dashboard new_edit_canvas_dashboard {
       }
     }
   }
+  block v15: VizBlock {
+    label: 'test custom'
+    viz: CustomChart {
+      dataset: test_ds_24
+      custom_chart_id: 105
+      field count_id: VizFieldFull {
+        ref: 'metric_3'
+        format {
+          type: 'text'
+        }
+      }
+      field owner_id3: VizFieldFull {
+        ref: ref('public_activities', 'owner_id3')
+        format {
+          type: 'number'
+          pattern: 'inherited'
+        }
+      }
+    }
+  }
   view: TabLayout {
     label: 'View 1'
     tab tab1: CanvasLayout {
@@ -333,15 +353,40 @@ Dashboard new_edit_canvas_dashboard {
       mobile {
         mode: 'auto'
       }
+      block v15 {
+        position: pos(20, 20, 400, 300)
+        layer: 1
+      }
     }
   }
   theme: H.themes.classic
   interactions: [
     FilterInteraction {
+      from: 'v1'
+      to: [
+        CustomMapping {
+          block: 'v15'
+          disabled: true
+        }
+      ]
+    },
+    FilterInteraction {
+      from: 'v2'
+      to: [
+        CustomMapping {
+          block: 'v15'
+          disabled: true
+        }
+      ]
+    },
+    FilterInteraction {
       from: 'f2'
       to: [
         CustomMapping {
-          block: 'v1'
+          block: [
+            'v1',
+            'v15'
+          ]
           disabled: true
         }
       ]
@@ -355,7 +400,8 @@ Dashboard new_edit_canvas_dashboard {
             'v11',
             'v12',
             'v13',
-            'v14'
+            'v14',
+            'v15'
           ]
           disabled: true
         }
@@ -370,7 +416,8 @@ Dashboard new_edit_canvas_dashboard {
             'v11',
             'v12',
             'v13',
-            'v14'
+            'v14',
+            'v15'
           ]
           disabled: true
         }
@@ -385,7 +432,8 @@ Dashboard new_edit_canvas_dashboard {
             'v10',
             'v12',
             'v13',
-            'v14'
+            'v14',
+            'v15'
           ]
           disabled: true
         }
@@ -400,7 +448,8 @@ Dashboard new_edit_canvas_dashboard {
             'v10',
             'v11',
             'v13',
-            'v14'
+            'v14',
+            'v15'
           ]
           disabled: true
         }
@@ -415,7 +464,8 @@ Dashboard new_edit_canvas_dashboard {
             'v10',
             'v11',
             'v12',
-            'v14'
+            'v14',
+            'v15'
           ]
           disabled: true
         }
@@ -430,7 +480,26 @@ Dashboard new_edit_canvas_dashboard {
             'v10',
             'v11',
             'v12',
-            'v13'
+            'v13',
+            'v15'
+          ]
+          disabled: true
+        }
+      ]
+    },
+    FilterInteraction {
+      from: 'v15'
+      to: [
+        CustomMapping {
+          block: [
+            'v1',
+            'v2',
+            'v9',
+            'v10',
+            'v11',
+            'v12',
+            'v13',
+            'v14'
           ]
           disabled: true
         }
