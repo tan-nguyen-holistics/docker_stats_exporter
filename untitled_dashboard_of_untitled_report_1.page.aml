@@ -1,0 +1,35 @@
+Dashboard untitled_dashboard_of_untitled_report_1 {
+  title: 'Untitled Dashboard of Untitled Report'
+  block v1: VizBlock {
+    label: 'Untitled Report'
+    viz: DataTable {
+      dataset: test_ds_24
+      fields: [
+        VizFieldFull {
+          ref: 'edit_custom_metric'
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
+  interactions: []
+  view: CanvasLayout {
+    label: 'View 1'
+    height: 840
+    grid_size: 20
+    block v1 {
+      position: pos(20, 20, 400, 300)
+    }
+  }
+  theme: H.themes.vanilla
+}
