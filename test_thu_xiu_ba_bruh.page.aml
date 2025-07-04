@@ -1,7 +1,7 @@
 Dashboard test_thu_xiu_ba_bruh {
-  title: 'ah hihi do ngoc'
+  title: 'ah hihi do ngoc, hong biet gi het'
   block title: TextBlock {
-    content: @md test ne be;;
+    content: @md test ne be 1212121;;
   }
   interactions: []
   view: CanvasLayout {
