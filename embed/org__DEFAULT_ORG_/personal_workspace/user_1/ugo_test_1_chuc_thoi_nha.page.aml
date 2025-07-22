@@ -1,5 +1,5 @@
 Dashboard ugo_test_1_chuc_thoi_nha {
-  title: 'test 1 chuc thoi nha'
+  title: 'test 1 chuc thoi nha - ahihi'
   block title: TextBlock {
     content: @md # Your title goes here
 <font color="#D2D5DF">(Double click to edit)</font>;;
