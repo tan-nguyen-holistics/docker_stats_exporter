@@ -1,0 +1,34 @@
+Dashboard dashboard_tests_111_ztghp {
+  title: 'Dashboard tests 111'
+  block v1: VizBlock {
+    label: 'tests'
+    viz: DataTable {
+      dataset: users
+      fields: [
+        VizFieldFull {
+          ref: r(public_users.name)
+          format {
+            type: 'text'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
+  interactions: []
+  view: CanvasLayout {
+    label: 'View 1'
+    height: 840
+    grid_size: 20
+    block v1 {
+      position: pos(20, 20, 400, 300)
+    }
+  }
+  theme: H.themes.vanilla
+}

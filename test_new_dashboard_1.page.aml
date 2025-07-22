@@ -1,5 +1,5 @@
 Dashboard test_new_dashboard_1 {
-  title: 'test new dashboard hihi thu cai'
+  title: 'test new dashboard'
   block title: TextBlock {
     content: @md # Your title goes here
 <font color="#D2D5DF">(Double click to edit)</font>;;
@@ -23,15 +23,16 @@ Dashboard test_new_dashboard_1 {
           <img alt="sample dashboard 2" src="https://go.holistics.io/sample-dashboard-2-thumb" width="65%" />
         </a>
       </div>
-    </div>;;
+    </div>
+// test them by TN;;
   }
   interactions: []
   view: CanvasLayout {
     label: 'View 1'
-    height: 840
+    height: 880
     grid_size: 20
     block guide {
-      position: pos(20, 160, 1160, 660)
+      position: pos(20, 160, 1160, 680)
     }
     block title {
       position: pos(20, 20, 1160, 120)

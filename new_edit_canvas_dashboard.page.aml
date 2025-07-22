@@ -1,0 +1,509 @@
+Dashboard new_edit_canvas_dashboard {
+  title: 'canvas with tab'
+  block title: TextBlock {
+    content: @md # Your title goes here
+<font color="#D2D5DF">(Double click to edit)</font>;;
+  }
+  block v1: VizBlock {
+    label: 'sdasad'
+    viz: DataTable {
+      dataset: test_ds_24
+      theme {
+
+      }
+      fields: [
+        VizFieldFull {
+          ref: 'edit_custom_metric'
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
+  block v2: VizBlock {
+    label: 'asfd'
+    viz: DataTable {
+      dataset: test_ds_24
+      theme {
+
+      }
+      fields: [
+        VizFieldFull {
+          ref: 'metric_3'
+          format {
+            type: 'text'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
+  block v3: VizBlock {
+    label: 'Count of Reset Password Sent At'
+    viz: MetricKpi {
+      dataset: users
+      theme {
+
+      }
+      value: VizFieldFull {
+        ref: ref('public_users', 'reset_password_sent_at')
+        aggregation: 'count'
+        format {
+          type: 'number'
+        }
+      }
+      settings {
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+        alignment: 'left'
+      }
+    }
+    settings {
+      hide_label: true
+    }
+  }
+  block f1: FilterBlock {
+    label: 'Users Id'
+    type: 'field'
+    source: FieldFilterSource {
+      dataset: users
+      field: ref('public_users', 'id')
+    }
+    default {
+      operator: 'is'
+      value: []
+    }
+  }
+  block f2: FilterBlock {
+    label: 'Activities Id'
+    type: 'field'
+    source: FieldFilterSource {
+      dataset: test_ds_24
+      field: ref('public_activities', 'id')
+    }
+    default {
+      operator: 'is'
+      value: []
+    }
+  }
+  block v9: VizBlock {
+    label: 'sdasad'
+    viz: DataTable {
+      dataset: test_ds_24
+      theme {
+
+      }
+      fields: [
+        VizFieldFull {
+          ref: 'edit_custom_metric'
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        },
+        VizFieldFull {
+          ref: 'metric_3'
+          format {
+            type: 'text'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
+  block v10: VizBlock {
+    label: 'sdasad'
+    viz: DataTable {
+      dataset: test_ds_24
+      theme {
+
+      }
+      fields: [
+        VizFieldFull {
+          ref: 'edit_custom_metric'
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        },
+        VizFieldFull {
+          ref: 'metric_3'
+          format {
+            type: 'text'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
+  block v11: VizBlock {
+    label: 'sdasad'
+    viz: DataTable {
+      dataset: test_ds_24
+      theme {
+
+      }
+      fields: [
+        VizFieldFull {
+          ref: 'edit_custom_metric'
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        },
+        VizFieldFull {
+          ref: 'ahihi'
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
+  block v12: VizBlock {
+    label: 'asfd'
+    viz: DataTable {
+      dataset: test_ds_24
+      theme {
+
+      }
+      fields: [
+        VizFieldFull {
+          ref: 'metric_3'
+          format {
+            type: 'text'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
+  block v13: VizBlock {
+    label: 'new explore block'
+    viz: DataTable {
+      dataset: test_ds_24
+      theme {
+
+      }
+      fields: [
+        VizFieldFull {
+          ref: 'metric_3'
+          format {
+            type: 'text'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
+  block v14: VizBlock {
+    label: 'sdasad'
+    viz: DataTable {
+      dataset: test_ds_24
+      theme {
+
+      }
+      fields: [
+        VizFieldFull {
+          ref: 'edit_custom_metric'
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        },
+        VizFieldFull {
+          ref: 'abc_metric'
+          format {
+            type: 'date'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
+  block v15: VizBlock {
+    label: 'test custom'
+    viz: CustomChart {
+      dataset: test_ds_24
+      custom_chart_id: 105
+      field count_id: VizFieldFull {
+        ref: 'metric_3'
+        format {
+          type: 'text'
+        }
+      }
+      field owner_id3: VizFieldFull {
+        ref: ref('public_activities', 'owner_id3')
+        format {
+          type: 'number'
+          pattern: 'inherited'
+        }
+      }
+    }
+  }
+  view: TabLayout {
+    label: 'View 1'
+    tab tab1: CanvasLayout {
+      label: 'xyz'
+      height: 1760
+      grid_size: 20
+      block title {
+        position: pos(40, 240, 1160, 120)
+      }
+      block v1 {
+        position: pos(40, 480, 400, 300)
+        layer: 1
+      }
+      block v2 {
+        position: pos(400, 1420, 400, 300)
+        layer: 2
+      }
+      block v3 {
+        position: pos(880, 380, 260, 180)
+        layer: 3
+      }
+      block f1 {
+        position: pos(20, 20, 300, 100)
+        layer: 4
+      }
+      block f2 {
+        position: pos(360, 20, 300, 100)
+        layer: 5
+      }
+      block v4 {
+        position: pos(20, 800, 400, 300)
+        layer: 6
+      }
+      block v5 {
+        position: pos(440, 800, 400, 300)
+        layer: 7
+      }
+      block v6 {
+        position: pos(20, 1120, 400, 300)
+        layer: 8
+      }
+      block v7 {
+        position: pos(440, 1120, 400, 300)
+        layer: 9
+      }
+      block v8 {
+        position: pos(20, 1440, 400, 300)
+        layer: 10
+      }
+    }
+    tab tab2: CanvasLayout {
+      label: 'abc'
+      height: 800
+      grid_size: 20
+      mobile {
+        mode: 'auto'
+      }
+      block v15 {
+        position: pos(20, 20, 400, 300)
+        layer: 1
+      }
+    }
+  }
+  theme: H.themes.classic
+  interactions: [
+    FilterInteraction {
+      from: 'v1'
+      to: [
+        CustomMapping {
+          block: 'v15'
+          disabled: true
+        }
+      ]
+    },
+    FilterInteraction {
+      from: 'v2'
+      to: [
+        CustomMapping {
+          block: 'v15'
+          disabled: true
+        }
+      ]
+    },
+    FilterInteraction {
+      from: 'f2'
+      to: [
+        CustomMapping {
+          block: [
+            'v1',
+            'v15'
+          ]
+          disabled: true
+        }
+      ]
+    },
+    FilterInteraction {
+      from: 'v9'
+      to: [
+        CustomMapping {
+          block: [
+            'v10',
+            'v11',
+            'v12',
+            'v13',
+            'v14',
+            'v15'
+          ]
+          disabled: true
+        }
+      ]
+    },
+    FilterInteraction {
+      from: 'v10'
+      to: [
+        CustomMapping {
+          block: [
+            'v9',
+            'v11',
+            'v12',
+            'v13',
+            'v14',
+            'v15'
+          ]
+          disabled: true
+        }
+      ]
+    },
+    FilterInteraction {
+      from: 'v11'
+      to: [
+        CustomMapping {
+          block: [
+            'v9',
+            'v10',
+            'v12',
+            'v13',
+            'v14',
+            'v15'
+          ]
+          disabled: true
+        }
+      ]
+    },
+    FilterInteraction {
+      from: 'v12'
+      to: [
+        CustomMapping {
+          block: [
+            'v9',
+            'v10',
+            'v11',
+            'v13',
+            'v14',
+            'v15'
+          ]
+          disabled: true
+        }
+      ]
+    },
+    FilterInteraction {
+      from: 'v13'
+      to: [
+        CustomMapping {
+          block: [
+            'v9',
+            'v10',
+            'v11',
+            'v12',
+            'v14',
+            'v15'
+          ]
+          disabled: true
+        }
+      ]
+    },
+    FilterInteraction {
+      from: 'v14'
+      to: [
+        CustomMapping {
+          block: [
+            'v9',
+            'v10',
+            'v11',
+            'v12',
+            'v13',
+            'v15'
+          ]
+          disabled: true
+        }
+      ]
+    },
+    FilterInteraction {
+      from: 'v15'
+      to: [
+        CustomMapping {
+          block: [
+            'v1',
+            'v2',
+            'v9',
+            'v10',
+            'v11',
+            'v12',
+            'v13',
+            'v14'
+          ]
+          disabled: true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+Dashboard _kkusn {
+  title: 'Dashboard Foreign Id'
+  block v1: VizBlock {
+    label: 'Foreign Id'
+    viz: DataTable {
+      dataset: users
+      fields: [
+        VizFieldFull {
+          ref: r(public_users.foreign_id)
+          format {
+            type: 'text'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
+  interactions: []
+  view: CanvasLayout {
+    label: 'View 1'
+    height: 840
+    grid_size: 20
+    block v1 {
+      position: pos(20, 20, 400, 300)
+    }
+  }
+  theme: H.themes.vanilla
+}

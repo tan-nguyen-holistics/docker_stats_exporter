@@ -4,5 +4,4 @@ EmbedPortal test_portal {
     m_co_thay_t_dang_edit_o_day_ko,
     users,
   ]
-
 }
