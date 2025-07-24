@@ -2,3 +2,8 @@ Tag {
   name: 'new'
   color: '#0000ff'
 }
+
+Tag {
+  name: 'abc'
+  color: '#ffa500'
+}
