@@ -1,4 +1,4 @@
-@tag('new')
+@tag('new', 'abc')
 Dataset report_jobs {
   label: 'Report Jobs'
   description: ''
