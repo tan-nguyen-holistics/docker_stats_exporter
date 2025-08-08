@@ -333,8 +333,9 @@ Model test_query_model {
     public_tenants_1
   ]
 
-  persistence: FullPersistence {
+  persistence: IncrementalPersistence {
     schema: 'persisted'
+    incremental_column: 'updated_at'
     // view_name: ''
   }
 }
