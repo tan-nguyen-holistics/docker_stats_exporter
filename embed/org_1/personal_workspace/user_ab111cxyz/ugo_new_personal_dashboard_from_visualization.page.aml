@@ -1,5 +1,5 @@
 Dashboard ugo_new_personal_dashboard_from_visualization {
-  title: 'New personal dashboard from visualization 12'
+  title: 'New personal dashboard from visualization 12 abadsa'
   block v1: VizBlock {
     label: 'tests'
     viz: DataTable {
