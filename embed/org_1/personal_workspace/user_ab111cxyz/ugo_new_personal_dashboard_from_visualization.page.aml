@@ -1,11 +1,10 @@
 Dashboard ugo_new_personal_dashboard_from_visualization {
-  title: 'New personal dashboard from visualization'
+  title: 'New personal dashboard from visualization 12'
   block v1: VizBlock {
     label: 'tests'
     viz: DataTable {
       dataset: users
       theme {
-
       }
       fields: [
         VizFieldFull {
