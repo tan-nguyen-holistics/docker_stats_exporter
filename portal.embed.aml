@@ -1,3 +1,4 @@
+// add random
 EmbedPortal test_portal {
   objects: [
     test_nha_anh_oi,
