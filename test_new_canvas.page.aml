@@ -18,4 +18,5 @@ Dashboard test_new_canvas {
     }
   }
   theme: H.themes.vanilla
+  // 
 }
