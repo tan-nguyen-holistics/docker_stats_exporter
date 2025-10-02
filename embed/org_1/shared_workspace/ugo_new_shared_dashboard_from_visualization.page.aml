@@ -1,3 +1,4 @@
+@tag('abc')
 Dashboard ugo_new_shared_dashboard_from_visualization {
   title: 'New shared dashboard from visualization'
   block v1: VizBlock {
@@ -5,7 +6,6 @@ Dashboard ugo_new_shared_dashboard_from_visualization {
     viz: DataTable {
       dataset: users
       theme {
-
       }
       fields: [
         VizFieldFull {
