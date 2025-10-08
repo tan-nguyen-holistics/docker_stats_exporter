@@ -1,4 +1,4 @@
-// add something
+// add something, neww
 Dashboard new_xyz {
   title: 'new xyz'
   block title: TextBlock {
