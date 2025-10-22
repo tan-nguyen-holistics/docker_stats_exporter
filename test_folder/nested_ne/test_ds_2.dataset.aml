@@ -42,7 +42,7 @@ Dataset test_ds_24 {
     definition: @aql public_activities.created_at;;
     format: "LL-dd-yyyy"
   }
-  dimension aql_dim {
+  dimension aql_dim_121 {
     label: "Alo nghe hong"
     type: "text"
     definition: @aql public_activities.trackable_type;;
