@@ -1,4 +1,3 @@
-// test 121 11221 11 22 1 12111 12121 11
 Dataset test_ds_24 {
   label: 'Test Ds 2'
   description: '12331232121221 12121 1'
@@ -43,7 +42,7 @@ Dataset test_ds_24 {
     definition: @aql public_activities.created_at;;
     format: "LL-dd-yyyy"
   }
-  dimension aql_dim_12121 {
+  dimension aql_dim {
     label: "Alo nghe hong"
     type: "text"
     definition: @aql public_activities.trackable_type;;
