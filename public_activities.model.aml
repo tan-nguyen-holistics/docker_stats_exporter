@@ -93,7 +93,7 @@ Model public_activities {
     hidden: false
     definition: @sql {{ #SOURCE.tenant_id }};;
   }
-  dimension impersonator_id {
+  dimension impersonator_id_111 {
     label: 'Impersonator Id'
     type: 'number'
     hidden: false
