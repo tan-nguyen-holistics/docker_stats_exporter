@@ -6,19 +6,19 @@ Dataset broken_dataset {
     public_activities
   ]
   relationships: []
-  metric test {
+  metric atest {
     label: "Test"
     type: "number"
     description: ""
     definition: @aql 1;;
   }
-  metric test_2 {
+  metric atest_2 {
     label: "Test 2"
     type: "number"
     description: ""
     definition: @aql 2;;
   }
-  metric test_3 {
+  metric atest_3 {
     label: "Test 3"
     type: "number"
     description: ""
