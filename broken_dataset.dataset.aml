@@ -1,0 +1,9 @@
+Dataset broken_dataset {
+  label: 'to be broken',
+  description: ''
+  data_source_name: 'development_1'
+  models: [
+    public_activities
+  ]
+  relationships: []
+}
