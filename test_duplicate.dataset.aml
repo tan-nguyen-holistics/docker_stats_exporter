@@ -1,0 +1,13 @@
+@tag('new', 'abc')
+Dataset test_duplicate {
+  label: 'Report Jobs'
+  description: ''
+  data_source_name: 'development_1'
+  models: [
+    done_report_jobs,
+    job_queues
+  ]
+  relationships: [
+  ]
+  owner: 'scott.bui@holistics.io'
+}
