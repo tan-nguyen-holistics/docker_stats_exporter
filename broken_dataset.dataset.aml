@@ -3,7 +3,7 @@ Dataset broken_dataset {
   description: ''
   data_source_name: 'development_1'
   models: [
-    // public_activities
+    public_activities
   ]
   relationships: []
   metric atest {
@@ -18,7 +18,7 @@ Dataset broken_dataset {
     description: ""
     definition: @aql 2;;
   }
-  metric atest_3 {
+  metric atest_31 {
     label: "Test 3"
     type: "number"
     description: ""
