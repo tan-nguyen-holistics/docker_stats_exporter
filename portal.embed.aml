@@ -1,4 +1,4 @@
-// add random, test nha
+// add random, test nha, bay nha buoi oi
 EmbedPortal test_portal {
   objects: [
     test_nha_anh_oi,
