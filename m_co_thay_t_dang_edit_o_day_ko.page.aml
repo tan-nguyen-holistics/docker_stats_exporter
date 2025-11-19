@@ -9,7 +9,7 @@ Dashboard m_co_thay_t_dang_edit_o_day_ko {
       <div class="flex-1 flex flex-col items-center">
         <div class="w-full">
           <h2>Tips</h2>
-          <p>Add Visualization to make your dashboard more meaningful. <a href="https://docs.holistics.io/as-code/canvas-dashboard" target="_blank">Learn more</a></p>
+          <p>Add Visualization 1 to make your dashboard more meaningful. <a href="https://docs.holistics.io/as-code/canvas-dashboard" target="_blank">Learn more</a></p>
         </div>
         <img src="https://go.holistics.io/canvas-floating-panel" width="50%" alt="Canvas Dashboard Main Panel">
       </div>
