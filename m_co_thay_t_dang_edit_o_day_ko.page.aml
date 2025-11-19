@@ -1,4 +1,3 @@
-// abc 11 11 1 11
 Dashboard m_co_thay_t_dang_edit_o_day_ko {
   title: 'm co thay t dang edit o day ko- hihi'
   block title: TextBlock {
@@ -26,16 +25,53 @@ Dashboard m_co_thay_t_dang_edit_o_day_ko {
       </div>
     </div>;;
   }
-  interactions: []
+  block v_gibz: VizBlock {
+    label: 'Untitled Report'
+    viz: BubbleChart {
+      dataset: test_ds_24
+      x_col: VizFieldFull {
+        ref: r(public_activities.created_at)
+        transformation: 'datetrunc month'
+        format {
+          type: 'date'
+          pattern: 'LLL yyyy'
+        }
+      }
+      y_col: VizFieldFull {
+        ref: r(public_activities.id)
+        format {
+          type: 'number'
+          pattern: 'inherited'
+        }
+      }
+      z_col: VizFieldFull {
+        ref: r(public_activities.owner_id)
+        format {
+          type: 'number'
+          pattern: 'inherited'
+        }
+      }
+      settings {
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
   view: CanvasLayout {
     label: 'View 1'
-    height: 840
+    height: 1260
     grid_size: 20
     block guide {
       position: pos(20, 160, 1160, 660)
     }
     block title {
       position: pos(20, 20, 1160, 120)
+    }
+    block v_gibz {
+      position: pos(20, 840, 580, 400)
+      layer: 1
     }
   }
   theme: H.themes.classic
