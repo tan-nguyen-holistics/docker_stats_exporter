@@ -4,7 +4,7 @@ Dataset test_duplicate {
   description: ''
   data_source_name: 'development_1'
   models: [
-    done_report_jobs,
+    done_report_jobs1,
     job_queues
   ]
   relationships: [
