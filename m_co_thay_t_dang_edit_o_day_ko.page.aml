@@ -1,5 +1,5 @@
 Dashboard m_co_thay_t_dang_edit_o_day_ko {
-  title: 'm co thay t dang edit o day ko'
+  title: 'm co thay t dang edit o day ko- hihi'
   block title: TextBlock {
     content: @md t edit cho m coi ne
 ;;
@@ -9,7 +9,7 @@ Dashboard m_co_thay_t_dang_edit_o_day_ko {
       <div class="flex-1 flex flex-col items-center">
         <div class="w-full">
           <h2>Tips</h2>
-          <p>Add Visualization to make your dashboard more meaningful. <a href="https://docs.holistics.io/as-code/canvas-dashboard" target="_blank">Learn more</a></p>
+          <p>Add Visualization 1 to make your dashboard more meaningful. <a href="https://docs.holistics.io/as-code/canvas-dashboard" target="_blank">Learn more</a></p>
         </div>
         <img src="https://go.holistics.io/canvas-floating-panel" width="50%" alt="Canvas Dashboard Main Panel">
       </div>
@@ -25,16 +25,21 @@ Dashboard m_co_thay_t_dang_edit_o_day_ko {
       </div>
     </div>;;
   }
-  interactions: []
+
+  block x: new_edit_canvas_dashboard.block.v2
+
   view: CanvasLayout {
     label: 'View 1'
-    height: 840
+    height: 1260
     grid_size: 20
     block guide {
       position: pos(20, 160, 1160, 660)
     }
     block title {
       position: pos(20, 20, 1160, 120)
+    }
+    block x {
+      position: pos(180, 140, 580, 400)
     }
   }
   theme: H.themes.classic

@@ -1,0 +1,27 @@
+Dataset broken_dataset {
+  label: 'to be broken'
+  description: ''
+  data_source_name: 'development_1'
+  models: [
+    public_activities
+  ]
+  relationships: []
+  metric atest1 {
+    label: "Test"
+    type: "number"
+    description: ""
+    definition: @aql 1;;
+  }
+  metric atest_2 {
+    label: "Test 2"
+    type: "number"
+    description: ""
+    definition: @aql 2;;
+  }
+  metric atest_31 {
+    label: "Test 3"
+    type: "number"
+    description: ""
+    definition: @aql 3;;
+  }
+}
