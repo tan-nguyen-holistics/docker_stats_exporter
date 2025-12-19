@@ -1,7 +1,11 @@
+@tag('abc')
 Dashboard test_1 {
   title: 'test'
   block title: TextBlock {
-    content: @md # Your title goes here ;;
+    content: @md # Edit by user 1;;
+  }
+  block t_cmcm: TextBlock {
+    content: @md Add new block by user 1;;
   }
   interactions: []
   view: CanvasLayout {
@@ -10,6 +14,9 @@ Dashboard test_1 {
     grid_size: 20
     block title {
       position: pos(20, 20, 1160, 60)
+    }
+    block t_cmcm {
+      position: pos(60, 140, 320, 60)
     }
     mobile {
       mode: 'auto'
