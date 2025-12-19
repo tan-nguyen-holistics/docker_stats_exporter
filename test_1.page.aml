@@ -1,3 +1,4 @@
+@tag('new')
 Dashboard test_1 {
   title: 'test'
   block title: TextBlock {
@@ -36,19 +37,25 @@ Dashboard test_1 {
   block t_8klg: TextBlock {
     content: @md New tab creation;;
   }
+  block t_sucf: TextBlock {
+    content: @md Add another tab;;
+  }
   interactions: []
   view: TabLayout {
     label: 'View 1'
     tab view_1: CanvasLayout {
       label: 'Tab 1'
       width: 1020
-      height: 680
+      height: 1000
       grid_size: 20
       block title {
         position: pos(20, 20, 1160, 60)
       }
       block v_lkfr {
-        position: pos(20, 120, 580, 400)
+        position: pos(140, 580, 580, 400)
+      }
+      block t_sucf {
+        position: pos(40, 140, 220, 60)
       }
       mobile {
         mode: 'auto'
