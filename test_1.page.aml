@@ -4,23 +4,52 @@ Dashboard test_1 {
   block title: TextBlock {
     content: @md # Edit by user 1;;
   }
-  block t_cmcm: TextBlock {
-    content: @md Add new block by user 1;;
+  block v_lkfr: VizBlock {
+    label: 'Id and Name'
+    viz: DataTable {
+      dataset: users
+      theme {
+
+      }
+      fields: [
+        VizFieldFull {
+          ref: r(public_users.id)
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        },
+        VizFieldFull {
+          ref: r(public_users.name)
+          format {
+            type: 'text'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
   }
   interactions: []
   view: CanvasLayout {
     label: 'View 1'
-    height: 840
+    height: 680
     grid_size: 20
     block title {
       position: pos(20, 20, 1160, 60)
     }
-    block t_cmcm {
-      position: pos(60, 140, 320, 60)
+    block v_lkfr {
+      position: pos(20, 120, 580, 400)
     }
     mobile {
       mode: 'auto'
     }
+    width: 1020
   }
   theme: H.themes.vanilla
 }
