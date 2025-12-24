@@ -26,13 +26,58 @@ Dashboard ugo_dashboard_sum_of_sign_in_count_1 {
       hide_label: true
     }
   }
+  block t_j2ve: TextBlock {
+    content: @md xyz abc;;
+  }
+  block t_tffg: TextBlock {
+    content: @md abc xyz;;
+  }
   interactions: []
-  view: CanvasLayout {
+  view: TabLayout {
     label: 'View 1'
-    height: 840
-    grid_size: 20
-    block v1 {
-      position: pos(460, 380, 260, 180)
+    tab view_1: CanvasLayout {
+      label: 'test by a tan'
+      height: 840
+      grid_size: 20
+      block v1 {
+        position: pos(620, 140, 260, 180)
+      }
+    }
+    tab tab_4ouz: CanvasLayout {
+      label: 'a hihi do ngoc'
+      width: 1300
+      height: 800
+      grid_size: 20
+      auto_expand_vertically: true
+      block t_j2ve {
+        position: pos(520, 550, 120, 60)
+      }
+      mobile {
+        mode: 'auto'
+      }
+    }
+    tab tab_d1hq: CanvasLayout {
+      label: 'Untitled'
+      width: 1300
+      height: 800
+      grid_size: 20
+      auto_expand_vertically: true
+      block t_tffg {
+        position: pos(520, 550, 120, 60)
+      }
+      mobile {
+        mode: 'auto'
+      }
+    }
+    tab tab_3p6w: CanvasLayout {
+      label: 'Untitled'
+      width: 1300
+      height: 800
+      grid_size: 20
+      auto_expand_vertically: true
+      mobile {
+        mode: 'auto'
+      }
     }
   }
   theme: H.themes.classic
