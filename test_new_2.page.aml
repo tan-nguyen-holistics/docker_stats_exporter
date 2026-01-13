@@ -1,5 +1,6 @@
 Dashboard test_new_2 {
-  title: 'test new xyz'
+  title: 'test new 2'
+  owner: 'admin@domain.com'
   block title: TextBlock {
     content: @md # Your title goes here ;;
   }

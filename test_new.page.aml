@@ -1,81 +1,21 @@
 Dashboard test_new {
-  title: 'abc xyz'
+  title: 'test new'
+  owner: 'admin@domain.com'
   block title: TextBlock {
     content: @md # Your title goes here ;;
   }
-  block v1: VizBlock {
-    label: 'test'
-    viz: DataTable {
-      dataset: users
-      fields: [
-        VizFieldFull {
-          ref: r(public_users.name)
-          format {
-            type: 'text'
-          }
-        }
-      ]
-      settings {
-        show_row_number: true
-        aggregate_awareness {
-          enabled: true
-          debug_comments: true
-        }
-      }
-    }
-  }
-  block f1: FilterBlock {
-    label: 'Text xyz'
-    type: 'text'
-    default {
-      operator: 'is'
-      value: '1'
-    }
-  }
-  view: TabLayout {
+  interactions: []
+  view: CanvasLayout {
     label: 'View 1'
-    tab tab2: CanvasLayout {
-      label: 'Tab 2'
-      height: 800
-      grid_size: 20
-      mobile {
-        mode: 'auto'
-      }
+    width: 1300
+    height: 800
+    grid_size: 20
+    auto_expand_vertically: true
+    block title {
+      position: pos(20, 20, 1260, 60)
     }
-    tab tab1: CanvasLayout {
-      label: 'Tab 1'
-      height: 840
-      grid_size: 20
-      block v1 {
-        position: pos(20, 100, 400, 300)
-        layer: 1
-      }
-      block title {
-        position: pos(20, 20, 1160, 60)
-      }
-      mobile {
-        mode: 'auto'
-      }
-    }
-    tab tab3: CanvasLayout {
-      label: 'Untitled'
-      height: 800
-      grid_size: 20
-      mobile {
-        mode: 'auto'
-      }
-    }
-    tab tab4: CanvasLayout {
-      label: 'Untitled'
-      height: 800
-      grid_size: 20
-      mobile {
-        mode: 'auto'
-      }
-      block f1 {
-        position: pos(180, 220, 300, 100)
-        layer: 1
-      }
+    mobile {
+      mode: 'auto'
     }
   }
   theme: H.themes.vanilla

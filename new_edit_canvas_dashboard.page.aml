@@ -347,7 +347,7 @@ Dashboard new_edit_canvas_dashboard {
       }
     }
     tab tab2: CanvasLayout {
-      label: 'abc'
+      label: 'abc hehe'
       height: 800
       grid_size: 20
       mobile {
