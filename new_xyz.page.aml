@@ -1,3 +1,4 @@
+// test tua lua
 Dashboard new_xyz {
   title: 'new xyz'
   block title: TextBlock {
