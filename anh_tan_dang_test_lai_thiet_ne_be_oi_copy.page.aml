@@ -1,0 +1,76 @@
+Dashboard anh_tan_dang_test_lai_thiet_ne_be_oi_copy {
+  title: 'anh Tan dang test lai thiet ne be oi (Copy)'
+  owner: 'admin@domain.com'
+  block title: TextBlock {
+    content: @md # Your title goes here ;;
+  }
+  block v_3h41: VizBlock {
+    label: 'hihi'
+    viz: DataTable {
+      dataset: users
+      fields: [
+        VizFieldFull {
+          ref: r(public_users.role)
+          format {
+            type: 'text'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
+  block v_9pjf: VizBlock {
+    label: 'test dai me no di'
+    viz: DataTable {
+      dataset: broken_dataset
+      theme {
+
+      }
+      fields: [
+        VizFieldFull {
+          ref: r(broken_dataset.atest_2)
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
+  interactions: []
+  view: CanvasLayout {
+    label: 'View 1'
+    width: 1300
+    height: 810
+    grid_size: 20
+    auto_expand_vertically: true
+    block title {
+      position: pos(20, 20, 1260, 60)
+    }
+    block v_3h41 {
+      position: pos(20, 100, 620, 420)
+      layer: 1
+    }
+    block v_9pjf {
+      position: pos(350, 370, 620, 420)
+      layer: 1
+    }
+    mobile {
+      mode: 'auto'
+    }
+  }
+  theme: H.themes.vanilla
+}
