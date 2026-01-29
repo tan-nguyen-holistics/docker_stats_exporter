@@ -2,7 +2,7 @@ Dashboard test_new_dashboard {
   title: 'Dashboard for Public Activities'
   description: 'This dashboard provides insights into public activities over time, including different metrics associated with these activities.'
   block t1: TextBlock {
-    content: @md # Dashboard for Public Activities;;
+    content: @md # Dashboard for Public Activities 1;;
   }
   block t2: TextBlock {
     content: @md This dashboard provides insights into public activities over time, including different metrics associated with these activities.;;

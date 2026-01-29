@@ -6,7 +6,7 @@ Dataset broken_dataset {
     public_activities
   ]
   relationships: []
-  metric atest {
+  metric atest1 {
     label: "Test"
     type: "number"
     description: ""

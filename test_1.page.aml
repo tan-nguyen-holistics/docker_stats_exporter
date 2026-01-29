@@ -1,18 +1,78 @@
+@tag('new')
 Dashboard test_1 {
   title: 'test'
   block title: TextBlock {
-    content: @md # Your title goes here ;;
+    content: @md # Edit by user 1;;
+  }
+  block v_lkfr: VizBlock {
+    label: 'Id and Name'
+    viz: DataTable {
+      dataset: users
+      theme {
+      }
+      fields: [
+        VizFieldFull {
+          ref: r(public_users.id)
+          format {
+            type: 'number'
+            pattern: 'inherited'
+          }
+        },
+        VizFieldFull {
+          ref: r(public_users.name)
+          format {
+            type: 'text'
+          }
+        }
+      ]
+      settings {
+        show_row_number: true
+        aggregate_awareness {
+          enabled: true
+          debug_comments: true
+        }
+      }
+    }
+  }
+  block t_8klg: TextBlock {
+    content: @md New tab creation;;
+  }
+  block t_sucf: TextBlock {
+    content: @md Add another tab;;
   }
   interactions: []
-  view: CanvasLayout {
+  view: TabLayout {
     label: 'View 1'
-    height: 840
-    grid_size: 20
-    block title {
-      position: pos(20, 20, 1160, 60)
+    tab view_1: CanvasLayout {
+      label: 'Tab 1'
+      width: 1020
+      height: 1000
+      grid_size: 20
+      block title {
+        position: pos(20, 20, 1160, 60)
+      }
+      block v_lkfr {
+        position: pos(140, 580, 580, 400)
+      }
+      block t_sucf {
+        position: pos(40, 140, 220, 60)
+      }
+      mobile {
+        mode: 'auto'
+      }
     }
-    mobile {
-      mode: 'auto'
+    tab tab_5qbn: CanvasLayout {
+      label: 'Tab 2'
+      width: 1300
+      height: 800
+      grid_size: 20
+      auto_expand_vertically: true
+      block t_8klg {
+        position: pos(100, 140, 220, 60)
+      }
+      mobile {
+        mode: 'auto'
+      }
     }
   }
   theme: H.themes.vanilla
