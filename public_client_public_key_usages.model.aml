@@ -1,7 +1,7 @@
 Model public_client_public_key_usages {
   type: 'table'
   label: 'Client Public Key Usages'
-  description: 'test nua ne'
+  description: 'test nua ne 11'
   data_source_name: 'development_1'
   dimension id {
     label: 'Id'
