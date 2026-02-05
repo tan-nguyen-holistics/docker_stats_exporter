@@ -21,7 +21,7 @@ Dataset broken_dataset {
   metric atest_31 {
     label: "Test 3"
     type: "number"
-    description: ""
+    description: "test thu update cai"
     definition: @aql 3;;
   }
 }
