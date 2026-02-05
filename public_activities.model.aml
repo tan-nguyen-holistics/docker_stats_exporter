@@ -3,7 +3,7 @@
 Model public_activities {
   type: 'table'
   label: 'Activities 1'
-  description: 'update testing'
+  description: 'update testing 12121'
   data_source_name: 'development_1'
   dimension id {
     label: 'Id'
