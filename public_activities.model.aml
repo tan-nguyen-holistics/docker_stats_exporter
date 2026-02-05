@@ -1,3 +1,5 @@
+// test cai lah
+
 Model public_activities {
   type: 'table'
   label: 'Activities 1'
